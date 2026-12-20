@@ -1,0 +1,143 @@
+.village-scene[data-room] .village-world {overflow:visible}
+.village-world::before {display:none}
+.tilt-floor,.paving,.standing,.scenery,.optics,.step-dust,.light-spill,.cast {position:absolute;pointer-events:none}
+.tilt-floor,.paving,.optics {inset:0;width:100%;height:100%}
+.tilt-floor {isolation:isolate;filter:brightness(.82) saturate(.83) contrast(1.07);transition:filter .64s}
+.tilt-floor::after {content:'';position:absolute;inset:0 var(--east) 0 var(--west);background:linear-gradient(#091c3699,#13233d28 55%,#0a1b345e)}
+[data-room] .tilt-floor::after {inset:0}
+.track-game .tilt-floor .village-landscape {filter:none}
+.paving.east {height:104%}
+.standing {width:0;height:0;transform-origin:0 0}
+.scenery {background-repeat:no-repeat;filter:brightness(.92) saturate(.91);transition:filter .6s,opacity .35s}
+.standing[data-behind=true] {opacity:.37}
+.standing:not(.lamp) .lanterns span {opacity:.57;animation:none}
+.standing.tower .lanterns span:first-child {background:radial-gradient(#ffdc8966,transparent 66%)}
+.standing .tower-rift {left:-255px;top:-337px}
+.standing .lanterns {right:auto;bottom:auto}
+.lamp .lanterns span {background:radial-gradient(#fffce5 1%,#ffd177ab 6%,#ff9c3f4d 22%,transparent 66%)}
+.lamp .lanterns b {background:linear-gradient(#ffcf8880,#ffac5317);mask-image:radial-gradient(ellipse 49% 75% at 50% 25%,black,transparent);clip-path:none;filter:blur(5px);height:59%}
+.light-spill {
+  width:185px;height:130px;transform:translate(-50%,-50%);
+}
+.light-spill::before {content:'';position:absolute;inset:0;mix-blend-mode:screen;
+  background:radial-gradient(ellipse,#ffe5a578,#ee8c393d 40%,transparent 71%);
+}
+.light-spill .cast {mix-blend-mode:multiply;left:50%;top:50%;height:12px;filter:blur(2px)}
+.village-world :is(.character-shadow,.cast) {
+  width:var(--length);opacity:var(--shade);background:radial-gradient(ellipse at 26% 50%,#08091a 0%,#190e1699 46%,transparent 73%);
+  transform-origin:14% 50%;transform:translate(-14%,0) rotate(var(--angle));border-radius:50%;
+}
+.village-world .character-shadow {height:15px;bottom:-6px}
+.village-world .character-shadow:before {content:'';position:absolute;left:-5px;top:2px;width:21px;height:9px;background:#080910;border-radius:50%}
+.village-world :is(.village-actor-pin,.village-entity,.field-owl) {transform-origin:50% 100%;transform:translate(-50%,-100%) scale(var(--depth))}
+.village-world .field-owl[data-facing=left] .owl-pose {transform:scaleX(-1)}
+.field-owl .character-shadow {scale:.65;left:55%;bottom:-1px}
+.village-actor-pin,.village-entity--person {filter:none}
+.village-hero .hero-pose {translate:0 var(--lift)}
+.step-dust {bottom:0;left:50%}
+.step-dust i {position:absolute;width:4px;height:3px;background:#ecd7ab;border-radius:50%;filter:blur(.6px);animation:dust .18s ease-out both}
+.step-dust i:nth-child(2) {left:-9px;animation-delay:.03s}
+.step-dust i:nth-child(3) {left:7px;animation-direction:alternate}
+@keyframes dust {from{opacity:.62}to{translate:-6px -10px;scale:2;opacity:0}}
+[data-focus=true] .tilt-floor {filter:brightness(.62) saturate(.72) blur(3.7px)}
+[data-focus=true] .scenery {filter:brightness(.7) blur(1.8px)}
+.village-world .weather {z-index:9000;left:var(--west);right:var(--east)}
+.village-world .weather[data-weather=fog] {background:#23355242}
+.optics {z-index:2;overflow:hidden;box-shadow:inset 0 0 11vw #030a1870}
+.optics canvas {width:100%;height:100%;opacity:.03;image-rendering:pixelated}
+.optics:before,.optics:after {
+  content:'';position:absolute;left:0;right:0;height:17%;backdrop-filter:blur(2.8px);
+  mask-image:linear-gradient(#000,transparent);top:0;
+}
+.optics:after {top:auto;bottom:0;height:18%;mask-image:linear-gradient(transparent,#000)}
+.optics i {position:absolute;width:2px;height:2px;background:#eee3cb;border-radius:50%;animation:ash ease-in-out infinite}
+@keyframes ash {0%,100%{opacity:0}40%{opacity:.8;translate:-2vw -5vh}100%{translate:9vw -14vh}}
+.tree .scenery,.flag .scenery {transform-origin:bottom center;animation:breeze 6.7s ease-in-out infinite alternate;animation-delay:var(--delay)}
+.flag .scenery {transform-origin:top center;animation-name:banner;animation-duration:2.3s}
+@keyframes breeze {from{transform:skewX(-1deg)}to{transform:skewX(1.6deg)}}
+@keyframes banner {from{transform:skewX(-4deg)}to{transform:skewX(7deg) scaleY(.94)}}
+.track-game .village-entity .entity-name,.track-game .village-entity .scene-marker,.track-game .npc-hint,
+.track-game :is(.field-location,.field-wallet,.field-tools button,.field-tools kbd,.village-toolbar,.village-toolbar button,.dialogue-dialog,.dialogue-dialog button,.dialogue-paper,.title-screen button,.opening-scene button) {
+  border:0;outline:0;box-shadow:none;background:transparent;backdrop-filter:none;color:#fff2d2;
+  text-shadow:0 1px 3px #0b0a0a,0 0 6px #0b0a0a,0 2px 1px #161116;
+}
+.track-game .village-scene::after {background:linear-gradient(#030b1b95,transparent 14%,transparent 86%,#040b19ad),radial-gradient(ellipse,transparent 48%,#07102066)}
+.track-game .field-tools button {filter:drop-shadow(0 2px 3px #080611)}
+.track-game .field-tools button svg {stroke:#f8e7c6}
+.track-game .field-tools kbd {right:0;bottom:-5px}
+.track-game .field-location strong {font-size:clamp(17px,1.6vw,24px);letter-spacing:.14em}
+.track-game .field-location p {background:none;border:0}
+.track-game .field-location {padding:2px 6px}
+.track-game .field-wallet,.track-game .village-toolbar {padding:2px 5px}
+.track-game .village-toolbar button:not(:disabled),.track-game .dialogue-dialog button:not(:disabled) {background:none;border:0}
+.track-game .village-toolbar button {font-size:.9rem}
+.track-game .field-wallet .coin-count {background:none;color:#e9c184}
+.track-game .village-entity .entity-name {font-size:15px;letter-spacing:.08em}
+.track-game .village-entity .scene-marker,.track-game .npc-hint {font-size:23px;color:#fff2c0}
+.track-game .npc-hint {top:-19px;right:0}
+.talk-cue {position:absolute;top:-36px;left:50%;margin-left:-15px;width:30px;padding:4px 0 10px;
+  color:#251711;background:#ffe9b9;font:bold 17px Georgia;filter:drop-shadow(0 2px 3px black);
+  clip-path:polygon(9% 2%,97% 0,100% 73%,66% 77%,46% 99%,44% 76%,0 72%,1% 8%);
+  animation:cue .86s ease-in-out infinite alternate}
+@keyframes cue {to{translate:0 -6px}}
+.track-game dialog.track-dialog.dialogue-dialog {
+  border-radius:0;padding:clamp(20px,3vw,38px);background:
+    repeating-linear-gradient(12deg,#66452008 0 1px,transparent 1px 4px),
+    radial-gradient(ellipse,#f6ecd2,#dbbe8e);color:#352619;text-shadow:none;
+  clip-path:polygon(0 3%,14% 1%,32% 2%,62% 0,91% 2%,99.7% 1%,100% 33%,99.5% 71%,100% 98%,67% 99%,48% 98%,23% 100%,.5% 98%,0 74%,.3% 28%);
+}
+.track-game dialog.track-dialog.dialogue-dialog :is(.dialog-heading,.field-label,.dialogue-paper,.icon-button,.text-button,.dialogue-line,button:not(:disabled)) {color:#39291b;text-shadow:none;border:0;box-shadow:none}
+.track-game .dialogue-dialog .dialogue-paper {padding:.7rem}
+.track-game .dialogue-dialog .dialog-heading {border-image:linear-gradient(90deg,#84562999,transparent) 1;border-bottom:1px solid}
+.track-game .dialogue-dialog button:not(:disabled):hover {color:#973819;text-decoration:underline}
+.track-game :is(.field-tools,.village-toolbar,.dialogue-dialog,.title-screen,.opening-scene) button:focus-visible {outline:2px dashed #c99555;outline-offset:2px}
+@media (prefers-reduced-motion:reduce) {
+  .optics i,.talk-cue,.tree .scenery,.flag .scenery {animation:none}
+  .step-dust {display:none}
+  .village-hero .hero-pose {translate:0}
+}
+
+.track-game .village-scene[data-room] .village-entity--exit .scene-marker {background:none}
+.track-game .village-entity--entrance:not(:hover,:focus-visible,[data-near=true]) .entity-name {opacity:0}
+.resident-name {
+  position:absolute;pointer-events:none;white-space:nowrap;color:#ffebc6;
+  font-weight:700;text-shadow:0 1px 2px #08080c,0 0 5px #100c08,0 2px 3px #140900;
+  transform-origin:50% 0;transform:translate(-50%,2px) scale(var(--depth));
+}
+.track-game .village-entity--exit .entity-name {top:0;left:100%}
+.track-game .village-world .village-entity--person[data-near=true] .entity-name {color:#ffdf9a}
+.track-game .dialogue-dialog .dialog-actions button:not(:disabled) {color:#512515;font-weight:700}
+.track-game .dialogue-dialog .dialog-actions button:not(:disabled)::before {content:'› ';color:#964720}
+.track-game .dialogue-dialog .portrait figcaption {color:#50351e;text-shadow:none}
+.track-game .dialogue-dialog::backdrop {background:linear-gradient(transparent 45%,#030b18aa)}
+.track-game .track-dialog:not(.dialogue-dialog) {border:none;outline:none;background:radial-gradient(ellipse,#f8eed6,#deca9f);box-shadow:0 8px 32px #08091699}
+.track-game .track-dialog:not(.dialogue-dialog) button {border:none;box-shadow:none;background:#673b1312}
+.track-game .track-dialog:not(.dialogue-dialog) button:is(.primary,[aria-pressed=true]) {background:#613427;color:#fff2d6}
+.track-game .village-scene {background:#111b25}
+.village-world .village-entity--person img {height:66px;transform-origin:50% 100%}
+.village-scene[data-room] .village-entity--person img {height:75px}
+.resident-pose[data-left=true] {transform:scaleX(-1)}
+@media (prefers-reduced-motion:no-preference) {
+  .resident-pose {animation:resident-breath 3.6s ease-in-out infinite}
+  @keyframes resident-breath {0%,100% {scale:1 1} 48% {scale:1 1.014}}
+}
+.village-world .standing.tree .scenery {animation-duration:7.3s}
+@media(max-width:620px) {
+ .track-game .village-toolbar {gap:7px;max-width:98vw}
+ .track-game .village-toolbar button {font-size:12px}
+ .track-game .village-instructions {font-size:10px}
+ .track-game .dialogue-dialog {padding:17px 13px}
+}
+
+.village-scene:not([data-room]) .tilt-floor::before {
+  content:'';position:absolute;inset:-132px var(--east) auto var(--west);height:142px;
+  background:linear-gradient(#18213944,#0c1c33),url('/assets/village/clocktown.png') center top/1500px 1000px repeat-x;
+  transform:scaleY(-1);filter:blur(4px);
+}
+.village-scene:not([data-room]) .tilt-floor::after {top:-130px}
+.standing .lanterns b {opacity:.7}
+.track-game .field-tools button:hover,.track-game .title-screen button:hover,
+.track-game .village-toolbar button:not(:disabled):hover {box-shadow:none;color:#ffe0a0;filter:drop-shadow(0 0 5px #ffbc56)}
+.track-game .village-entity--entrance:focus-visible,.track-game .village-entity:focus-visible {outline:1px dashed #f6ddb3}
+.track-game .village-world .village-entity--exit .entity-name {font-size:12px}
+[data-focus=true] .optics::before {height:12%}

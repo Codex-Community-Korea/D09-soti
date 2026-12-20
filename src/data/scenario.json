@@ -1,0 +1,141 @@
+{
+  "title": "서브텍스트 랩: 말하지 않은 마을",
+  "testimonyClues": [
+    {
+      "id": "doyun-recantation",
+      "triggerId": "e1-pin",
+      "title": "도윤의 첫 진술 번복",
+      "text": "도윤은 해당 시각 공방에 있었으며 점검 연기는 자신의 결정이었다고 인정했다."
+    },
+    {
+      "id": "jisu-recantation",
+      "triggerId": "e2-time",
+      "title": "지수의 온실 진술 번복",
+      "text": "지수는 18시 10분 전후 온실에 계속 있었다는 진술을 철회했다."
+    }
+  ],
+  "episodes": [
+    {
+      "id": "bell",
+      "title": "1장 · 멈춘 저녁 종",
+      "summary": "18시, 종이 멎었다. 누가 비상 레버를 내렸고 왜 숨겼는지 확인한다.",
+      "mainPuzzleIds": [
+        "m01",
+        "m02",
+        "m03",
+        "m04",
+        "m05",
+        "m06"
+      ],
+      "sidePuzzleIds": [
+        "s01",
+        "s02",
+        "s03",
+        "s04",
+        "s05",
+        "s06",
+        "s07",
+        "s08"
+      ],
+      "initialPuzzleIds": [
+        "m01",
+        "s01",
+        "s02",
+        "s03",
+        "s04",
+        "s05",
+        "s06",
+        "s07",
+        "s08"
+      ],
+      "coreClueIds": [
+        "delay-slip",
+        "fracture",
+        "delivery",
+        "letter-fragment",
+        "harbor-log",
+        "lever-note"
+      ],
+      "verdict": {
+        "culpritId": "doyun",
+        "minClues": 6,
+        "requiredClueIds": [
+          "delay-slip",
+          "fracture",
+          "lever-note"
+        ],
+        "resolution": "도윤은 갈라진 고정핀을 발견하고 종의 낙하를 막았다. 고의로 종을 망가뜨린 것이 아니라, 미뤄 둔 점검이 드러날까 두려워 정지 이유를 숨겼다."
+      },
+      "contradictions": [
+        {
+          "speakerId": "doyun",
+          "witnessId": "hajin",
+          "time": "첫째 날 17:55",
+          "claim": "도윤은 공방을 비웠다고 주장한다.",
+          "counterclaim": "하진은 공방에서 도윤에게 차를 전달했다.",
+          "clueId": "delivery"
+        }
+      ]
+    },
+    {
+      "id": "ledger",
+      "title": "2장 · 원본이 사라진 장부",
+      "summary": "다음 날, 수리 기금의 원본 장부가 사라졌다. 사본의 발견과 원본의 이동을 구분한다.",
+      "mainPuzzleIds": [
+        "m07",
+        "m08",
+        "m09",
+        "m10",
+        "m11",
+        "m12"
+      ],
+      "sidePuzzleIds": [
+        "s09",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15"
+      ],
+      "initialPuzzleIds": [
+        "m07",
+        "s09",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15"
+      ],
+      "coreClueIds": [
+        "stock-ledger",
+        "carbon",
+        "latch",
+        "schedule",
+        "locker",
+        "signature"
+      ],
+      "verdict": {
+        "culpritId": "jisu",
+        "minClues": 6,
+        "requiredClueIds": [
+          "latch",
+          "locker",
+          "signature"
+        ],
+        "resolution": "지수는 실수로 중복 기입한 수리비를 숨기려고 원본을 사물함에 옮겼다. 유라의 사본 제작은 원본 분실과 별개의 일이었다."
+      },
+      "contradictions": [
+        {
+          "speakerId": "jisu",
+          "witnessId": "minho",
+          "time": "둘째 날 18:09–18:20",
+          "claim": "지수는 그동안 온실 안에 있었다고 주장한다.",
+          "counterclaim": "민호는 온실을 잠근 채 지수가 없었음을 확인했다.",
+          "clueId": "schedule"
+        }
+      ]
+    }
+  ]
+}

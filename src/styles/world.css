@@ -1,0 +1,42 @@
+.webgl-stage,.webgl-stage canvas,.world-controls {
+  position:absolute; inset:0; width:100%; height:100%;
+}
+.webgl-stage {background:#11151b}
+.webgl-stage canvas {display:block;opacity:0;transition:opacity .48s}
+.webgl-stage[data-loaded=true] canvas {opacity:1}
+.world-wait {position:absolute;top:50%;width:100%;text-align:center;color:#d5c8b4}
+.track-game .village-scene:has(.webgl-stage)::after {display:none}
+.world-controls {pointer-events:none;overflow:hidden}
+.world-controls button {
+  position:absolute;transform:translate(-50%,-100%);pointer-events:auto;min-width:36px;
+  height:38px;color:#fff1ca;font:700 22px var(--serif);text-shadow:0 1px 3px #15100b,0 0 6px #130f09;
+  background:none;border:0;padding:0;box-shadow:none;
+}
+.world-controls button span {
+  position:absolute;top:100%;left:50%;transform:translateX(-50%);white-space:nowrap;
+  font-size:13px;font-weight:600;letter-spacing:.04em;
+}
+.world-controls button:not([data-person],:hover,:focus-visible,[data-near=true]) span {display:none}
+.world-controls button i {position:absolute;top:-20px;right:-2px;font:700 20px Georgia}
+.world-controls button.hidden-coin {transform:translate(-50%,-50%);opacity:0}
+.world-controls button.hidden-coin:is(:hover,:focus-visible,[data-lit=true]) {opacity:1}
+.track-game .field-location,.track-game .field-tools button,.track-game .field-wallet,.track-game .village-toolbar {
+  background:rgba(18,20,24,.85);border:1px solid #928979;border-radius:5px;box-shadow:none;
+  color:#e6decd;text-shadow:none;filter:none;padding:7px 13px;
+}
+.track-game .field-tools button {padding:9px}
+.track-game .field-tools button:hover {filter:none;background:#353435;border-color:#e6decd}
+.track-game .field-tools kbd {right:-1px;bottom:-4px;font-size:10px}
+.track-game .field-tools svg {stroke:#e6decd}
+.track-game .field-location strong {font-size:16px;letter-spacing:.08em}
+.track-game .field-location p {font-size:13px;color:#d8cfbf}
+.track-game .village-toolbar button:not(:disabled) {filter:none;color:#ebe0c8;text-shadow:none}
+.track-game .village-toolbar button[aria-pressed=true] {text-decoration:underline}
+.track-game:has([data-rift=true]) .village-toolbar {opacity:0;pointer-events:none}
+@media(max-width:680px) {
+  .track-game .field-tools button {padding:7px}
+  .track-game .field-location,.track-game .village-toolbar {padding:5px 7px}
+  .track-game .field-location p {background:rgba(18,20,24,.85);padding:3px 7px;font-size:11px}
+  .track-game .field-location strong {font-size:13px}
+  .world-controls button span {font-size:11px}
+}

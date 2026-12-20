@@ -1,0 +1,336 @@
+{
+  "plaza": {
+    "name": "중앙 광장",
+    "shortName": "광장",
+    "description": "분수대를 중심으로 네 갈래 길이 이어진다.",
+    "ground": "#6f8b67",
+    "road": "#b99969",
+    "points": [
+      {
+        "kind": "exit",
+        "id": "tower",
+        "label": "↑ 시계탑 거리",
+        "x": 400,
+        "y": 50
+      },
+      {
+        "kind": "exit",
+        "id": "estate",
+        "label": "→ 저택과 정원",
+        "x": 725,
+        "y": 218
+      },
+      {
+        "kind": "exit",
+        "id": "harbor",
+        "label": "← 항구 부두",
+        "x": 75,
+        "y": 218
+      },
+      {
+        "kind": "exit",
+        "id": "oldtown",
+        "label": "↓ 구시가지",
+        "x": 400,
+        "y": 405
+      },
+      {
+        "kind": "npc",
+        "id": "eunseo",
+        "label": "은서",
+        "x": 510,
+        "y": 293
+      },
+      {
+        "kind": "object",
+        "id": "board",
+        "label": "마을 게시판",
+        "x": 224,
+        "y": 142,
+        "note": "게시판에 저녁 종이 멈췄다는 신고가 적혀 있다.",
+        "puzzle": "shadow"
+      },
+      {
+        "kind": "object",
+        "id": "fountain",
+        "label": "분수대와 우물",
+        "x": 385,
+        "y": 222,
+        "note": "분수대 뒤의 오래된 우물이 은서의 약도 출발점이다.",
+        "coins": 5
+      }
+    ]
+  },
+  "tower": {
+    "name": "낡은 시계탑 거리",
+    "shortName": "시계탑",
+    "description": "초침 소리가 멎은 공방과 좁은 골목.",
+    "ground": "#6b756d",
+    "road": "#a5937a",
+    "points": [
+      {
+        "kind": "exit",
+        "id": "plaza",
+        "label": "↓ 중앙 광장",
+        "x": 400,
+        "y": 403
+      },
+      {
+        "kind": "exit",
+        "id": "attic",
+        "label": "↑ 최상층 계단",
+        "x": 400,
+        "y": 60
+      },
+      {
+        "kind": "npc",
+        "id": "doyun",
+        "label": "도윤",
+        "x": 505,
+        "y": 238
+      },
+      {
+        "kind": "object",
+        "id": "clockwork",
+        "label": "시계공 공방",
+        "x": 210,
+        "y": 115,
+        "note": "공방 창에 멈춘 벽시계가 걸려 있다.",
+        "puzzle": "clock"
+      },
+      {
+        "kind": "object",
+        "id": "pin",
+        "label": "좁은 골목 · 갈라진 고정핀",
+        "x": 215,
+        "y": 284,
+        "note": "균열 안쪽에 갓 떨어진 쇳가루가 남아 있다.",
+        "clue": "fracture"
+      },
+      {
+        "kind": "object",
+        "id": "wall",
+        "label": "시계탑 외벽 · 회중시계",
+        "x": 608,
+        "y": 110,
+        "note": "외벽 아래 장식용 회중시계. 태엽이 들어 있지 않다.",
+        "coins": 5
+      }
+    ]
+  },
+  "estate": {
+    "name": "붉은 벽돌 저택 & 정원",
+    "shortName": "저택",
+    "description": "온실 유리 위로 저녁 빛이 남아 있다.",
+    "ground": "#668367",
+    "road": "#bc9e70",
+    "points": [
+      {
+        "kind": "exit",
+        "id": "plaza",
+        "label": "← 중앙 광장",
+        "x": 75,
+        "y": 218
+      },
+      {
+        "kind": "npc",
+        "id": "myeongju",
+        "label": "명주",
+        "x": 340,
+        "y": 248
+      },
+      {
+        "kind": "npc",
+        "id": "seojin",
+        "label": "서진",
+        "x": 569,
+        "y": 313
+      },
+      {
+        "kind": "object",
+        "id": "parlor",
+        "label": "저택 응접실",
+        "x": 265,
+        "y": 111,
+        "note": "선반 맞은편에 큰 거울이 걸려 있다.",
+        "puzzle": "mirror"
+      },
+      {
+        "kind": "object",
+        "id": "greenhouse",
+        "label": "온실 정원 · 찢어진 편지",
+        "x": 588,
+        "y": 125,
+        "note": "온실 바구니에 가장자리가 찢어진 편지가 있다.",
+        "clue": "letter-fragment",
+        "puzzle": "mosaic"
+      },
+      {
+        "kind": "object",
+        "id": "servants",
+        "label": "집사 대기실",
+        "x": 282,
+        "y": 366,
+        "note": "집사 대기실의 배달함에는 봉인이 멀쩡한 빈 봉투가 남았다.",
+        "puzzle": "letter"
+      }
+    ]
+  },
+  "harbor": {
+    "name": "안개 낀 항구 부두",
+    "shortName": "항구",
+    "description": "물안개가 창고와 여객선 사이를 흐른다.",
+    "ground": "#597478",
+    "road": "#aa906c",
+    "points": [
+      {
+        "kind": "exit",
+        "id": "plaza",
+        "label": "→ 중앙 광장",
+        "x": 725,
+        "y": 218
+      },
+      {
+        "kind": "npc",
+        "id": "yeongho",
+        "label": "영호",
+        "x": 471,
+        "y": 142
+      },
+      {
+        "kind": "npc",
+        "id": "nari",
+        "label": "나리",
+        "x": 470,
+        "y": 331
+      },
+      {
+        "kind": "object",
+        "id": "warehouse",
+        "label": "화물 창고 · 진흙 발자국",
+        "x": 217,
+        "y": 113,
+        "note": "비가 그친 뒤 생긴 진흙 발자국이 겹쳐 있다.",
+        "clue": "tracks",
+        "puzzle": "footprint"
+      },
+      {
+        "kind": "object",
+        "id": "tavern",
+        "label": "낡은 선술집",
+        "x": 261,
+        "y": 247,
+        "note": "벽에 출항 전 창고 상자를 확인한 메모가 붙어 있다.",
+        "puzzle": "cargo"
+      },
+      {
+        "kind": "object",
+        "id": "pier",
+        "label": "여객선 선착장 · 부두 출입부",
+        "x": 216,
+        "y": 372,
+        "note": "부두 출입부에는 그날 방문한 사람과 출항 기록이 따로 적혀 있다.",
+        "clue": "harbor-log",
+        "puzzle": "ferry"
+      }
+    ]
+  },
+  "oldtown": {
+    "name": "구시가지 골동품점 & 찻집",
+    "shortName": "구시가지",
+    "description": "찻잔과 오래된 책 냄새가 골목에 스민다.",
+    "ground": "#807354",
+    "road": "#bf9b69",
+    "points": [
+      {
+        "kind": "exit",
+        "id": "plaza",
+        "label": "↑ 중앙 광장",
+        "x": 400,
+        "y": 50
+      },
+      {
+        "kind": "npc",
+        "id": "hajin",
+        "label": "하진",
+        "x": 520,
+        "y": 190
+      },
+      {
+        "kind": "npc",
+        "id": "yura",
+        "label": "유라",
+        "x": 315,
+        "y": 313
+      },
+      {
+        "kind": "object",
+        "id": "books",
+        "label": "고서점",
+        "x": 226,
+        "y": 139,
+        "note": "가게 주인이 세 서랍에 쪽지를 붙여 두었다.",
+        "puzzle": "shelf"
+      },
+      {
+        "kind": "object",
+        "id": "tea",
+        "label": "찻집 테라스 · 찻잔",
+        "x": 622,
+        "y": 278,
+        "note": "미지근한 찻잔 아래에 빈 배달 받침이 놓여 있다.",
+        "clue": "cup-object",
+        "puzzle": "cup"
+      },
+      {
+        "kind": "object",
+        "id": "cellar",
+        "label": "비밀 지하실 입구",
+        "x": 481,
+        "y": 380,
+        "note": "지하실 문틈에는 종 수리비 영수증이 끼어 있다.",
+        "coins": 10
+      }
+    ]
+  },
+  "attic": {
+    "name": "시계탑 최상층",
+    "shortName": "최상층",
+    "description": "마침내 종이 멎은 자리에서 사건을 정리한다.",
+    "ground": "#51474b",
+    "road": "#987459",
+    "points": [
+      {
+        "kind": "exit",
+        "id": "tower",
+        "label": "↓ 시계탑 거리",
+        "x": 400,
+        "y": 405
+      },
+      {
+        "kind": "object",
+        "id": "shaft",
+        "label": "종추의 홈",
+        "x": 221,
+        "y": 240,
+        "note": "추가 오르내리던 홈의 가운데가 반들반들하다.",
+        "puzzle": "shaft"
+      },
+      {
+        "kind": "object",
+        "id": "bell",
+        "label": "종과 비상 레버",
+        "x": 400,
+        "y": 121,
+        "note": "굵은 종 아래에 수동으로 당기는 비상 레버가 있다."
+      },
+      {
+        "kind": "verdict",
+        "id": "desk",
+        "label": "사건 결론 작성",
+        "x": 594,
+        "y": 240
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light;
+  --night: #181412;
+  --parchment: #f3e8d2;
+  --paper-shade: #dfd0b2;
+  --gold: #c99e32;
+  --wax: #8b2e24;
+  --cobalt: #263849;
+  --ink: #35271e;
+  --muted: #705b44;
+  --rule: #b49a6e;
+  --serif: "Noto Serif KR", "Batang", "바탕", Georgia, serif;
+  --display: "Cinzel", Georgia, var(--serif);
+  --hand: "Segoe Print", "Nanum Pen Script", "궁서", cursive;
+  color: var(--ink);
+  font: 16px/1.55 var(--serif);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+button, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 2px solid var(--wax); outline-offset: 4px; }
+.paper-frame {
+  border: 1px solid var(--rule);
+  background: radial-gradient(ellipse at 32% 22%, #fff6e2aa, transparent 70%), var(--parchment);
+  box-shadow: inset 0 0 0 4px #f8edda, inset 0 0 0 5px #c3ac8270, 0 11px 25px #49342219;
+}
+.parchment-dialog { padding: 1.25rem; color: var(--ink); }
+.wax-seal {
+  border: 1px solid #682219;
+  background: radial-gradient(ellipse at 32% 22%, #a94d3c, var(--wax) 65%, #61221b);
+  box-shadow: inset 0 0 0 3px #e18e663d, 0 3px 0 #4b201c;
+  border-radius: 100% 90% 94% 89% / 88% 100% 88% 92%;
+  color: #fff0d4;
+  font-weight: 700;
+  padding: .5rem .85rem;
+}
+.wax-seal:hover { filter: brightness(1.13); }
+.index-tab {
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: inherit;
+  padding: .65rem .8rem;
+  white-space: nowrap;
+}
+.index-tab[aria-current="page"], .index-tab[aria-pressed="true"] { border-color: var(--gold); font-weight: 700; }
+.index-tab:hover { background: #c99e3218; }
+.gear-loader { width: 38px; height: 38px; animation: gear-spin 2.8s linear infinite; }
+@keyframes gear-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .gear-loader { animation: none; } }

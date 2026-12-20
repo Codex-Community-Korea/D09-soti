@@ -1,0 +1,19 @@
+{
+  "name": "subtext-art-atlas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite --host 127.0.0.1",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "check": "node scripts/check.js && vite build",
+    "art": "node --env-file-if-exists=.env scripts/generate_art_assets.js"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

@@ -1,0 +1,211 @@
+.village-scene {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  aspect-ratio: 1.66;
+  min-height: 320px;
+  border-radius: 4px;
+  background: #292523;
+  cursor: crosshair;
+  user-select: none;
+}
+
+.village-scene::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  content: '';
+  pointer-events: none;
+  box-shadow: inset 0 0 32px 5px #2c27284d;
+}
+
+.village-scene[data-room] {
+  background: radial-gradient(ellipse, #543829, #211915);
+}
+.room-painting { background-size: 200% 200%; background-repeat: no-repeat; }
+.village-scene[data-room] .village-world { overflow: hidden; }
+.village-scene[data-room] .village-entity--object .entity-name { opacity: 1; }
+.village-scene[data-room] .village-hero .hero-pose { height: 86px; width: 57.33px; }
+.village-scene[data-room] .village-entity--exit .scene-marker { background: #35594d; }
+@media (prefers-reduced-motion: no-preference) {
+  .village-scene { animation: enter-street .32s ease-out; }
+  .village-scene[data-fading="true"] { animation: enter-street .18s ease-in reverse both; }
+  @keyframes enter-street { from { opacity: 0; } to { opacity: 1; } }
+}
+
+.village-world {
+  position: absolute;
+  inset: 0 auto auto 0;
+  transform-origin: top left;
+  isolation: isolate;
+}
+
+.village-landscape {
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.village-extension { overflow: hidden; filter: saturate(.86) brightness(.94); }
+.village-extension img { width:100%; height:100%; display:block; }
+.village-extension[data-side="east"] img { height:104%; }
+.village-center { mask-image:linear-gradient(to right, transparent, black 3%, black 97%, transparent); }
+.village-map .village-waypoint { pointer-events:auto; cursor:pointer; transform:translate(-50%, -50%); }
+.village-world:has(.village-center) .weather { left:var(--west); right:var(--east); }
+.village-district {
+  position: absolute;
+  z-index: 1020;
+  transform: translate(-50%, -90%);
+  padding: 4px 9px;
+  border: 1px solid #cdaf78;
+  border-radius: 5px;
+  color: #ffe8b9;
+  background: #342820ec;
+  white-space: nowrap;
+  font: 700 20px/1.3 var(--serif);
+  pointer-events: none;
+}
+
+.village-entity, .village-actor-pin {
+  position: absolute;
+  transform: translate(-50%, -100%);
+}
+
+.village-entity {
+  display: grid;
+  justify-items: center;
+  align-items: end;
+  padding: 0;
+  min-width: 37px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  white-space: nowrap;
+}
+
+.village-entity:hover:not(:disabled) { filter: none; }
+.village-entity img {
+  position: relative;
+  height: 58px;
+  width: auto;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 1px #26170ec0);
+}
+
+.village-entity--person:hover img, .village-entity--person[data-near="true"] img {
+  filter: drop-shadow(0 1px 1px #26170eb0) drop-shadow(0 0 3px #ffe1a4b7);
+}
+
+.character-shadow {
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  width: 30px;
+  height: 10px;
+  border-radius: 50%;
+  background: #26171072;
+  transform: translateX(-50%);
+  filter: blur(1.4px);
+  pointer-events: none;
+}
+
+.village-actor-pin, .village-character { pointer-events: none; }
+.village-hero { position: relative; }
+.village-hero .hero-pose {
+  position: relative;
+  display: block;
+  height: 66px;
+  width: 44px;
+  background: url('/assets/village/detective-walk.png') var(--frame-x) var(--frame-y) / 533.333333% 533.333333% no-repeat;
+  transform: scaleX(var(--mirror));
+  filter: drop-shadow(0 1px 1px #211819) drop-shadow(0 0 1px #f0c78d);
+}
+
+
+.npc-hint {
+  position: absolute;
+  top: -11px;
+  right: -5px;
+  border: 1px solid #f8d99a;
+  border-radius: 40%;
+  padding: 1px 5px;
+  color: #fff1c6;
+  background: #884c34;
+  font: 800 15px/1.2 var(--serif);
+  box-shadow: 0 1px 3px #27152799;
+}
+
+.entity-name {
+  position: absolute;
+  top: 100%;
+  margin-top: 4px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  border: 1px solid #aa8957;
+  background: #2c231bec;
+  color: #fff0d1;
+  font-size: 14px;
+  line-height: 1.2;
+  box-shadow: 0 1px 3px #2c1c15a0;
+}
+
+.village-entity--object:not([data-near="true"], :hover, :focus-visible) .entity-name {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scene-marker {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid #efc98a;
+  border-radius: 50%;
+  background: #3b2d23e3;
+  color: #ffeac2;
+  box-shadow: 0 1px 3px #28190db0;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.village-entity--object[data-visited="true"] .scene-marker { background: #46584ae8; }
+.village-entity--entrance .scene-marker { background: #7a4632e9; }
+.village-entity[data-near="true"] .entity-name { border-color: #f9d392; background-color: #654128; }
+
+.village-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  padding: .45rem .3rem .2rem;
+}
+.village-instructions { font-size: .78rem; color: #e0c69f; }
+.village-toolbar button {
+  flex-shrink: 0;
+  padding: .26rem .55rem;
+  border-color: #8d6848;
+  background: #3b2b22;
+  color: #f3dfbe;
+  font-size: .76rem;
+}
+.village-toolbar button[aria-pressed="true"] { background: #69503a; border-color: #d0ab75; }
+
+.tower-landing {
+  position: absolute;
+  z-index: 2;
+  inset: 50% auto auto 50%;
+  width: min(90%, 350px);
+  padding: 1rem;
+  border-radius: 6px;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  cursor: auto;
+}
+.tower-landing p { margin: .6rem auto; }
+.tower-landing button { margin: .2rem; }
+
+@media (max-width: 480px) {
+  .village-scene { aspect-ratio: 1.06; }
+}

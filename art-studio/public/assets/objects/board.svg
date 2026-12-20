@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="192" height="192">
+    <defs>
+      <pattern id="stone" width="27" height="17" patternUnits="userSpaceOnUse"><path d="M0 .5H27M0 9h27M6 0v9m14 0v8" fill="none" stroke="#665041" stroke-opacity=".32"/><path d="M1 12h16m5 0h5M8 3h17" stroke="#fff0c9" opacity=".36"/></pattern>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".49" numOctaves="3" seed="13" stitchTiles="stitch"/></filter>
+      <radialGradient id="shade"><stop offset=".48" stop-color="#fff1c5" stop-opacity=".08"/><stop offset="1" stop-color="#302920" stop-opacity=".38"/></radialGradient>
+      <linearGradient id="water" x2="0" y2="100%"><stop stop-color="#a5b2a0"/><stop offset="1" stop-color="#496c70"/></linearGradient>
+      <radialGradient id="lamp"><stop stop-color="#ffdfa2"/><stop offset="1" stop-color="#ffc150" stop-opacity="0"/></radialGradient>
+    </defs><path d="M9 42V13M38 42V13" stroke="#674630" stroke-width="4"/><rect x="3" y="8" width="42" height="26" rx="3" fill="#936645" stroke="#4c392b" stroke-width="2"/><path d="M9 13h20v16H9z" fill="#ead5a7"/><path d="M13 17h12m-12 4h10m-10 4h7" stroke="#9f7f54"/></svg>

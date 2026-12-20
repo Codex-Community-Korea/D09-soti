@@ -1,0 +1,623 @@
+[
+  {
+    "id": "m01",
+    "title": "봉투를 내린 곳",
+    "track": "main",
+    "category": "cipher_code",
+    "picarats": 30,
+    "question": "우물→△→═→✦가 은서의 경로다.\n△는 소나무, ═는 다리, ✦는 등불, ◆는 바위다.\n은서가 봉투를 둔 순서와 장소를 고르세요.",
+    "svgDiagram": "",
+    "options": [
+      "우물·바위·다리·등불",
+      "우물·소나무·다리·등불",
+      "우물·소나무·등불·다리"
+    ],
+    "answerIndex": 1,
+    "hints": [
+      "기호에 이름을 하나씩 붙이세요.",
+      "△와 ◆를 구분하세요.",
+      "다리를 지난 뒤 ✦에서 멈춥니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 순서를 그대로 읽으면 소나무, 다리, 등불이다.",
+    "rewardClueId": "delay-slip",
+    "rewardText": "고정핀 점검을 오늘에서 내일로 변경한다. 결재 서명은 도윤."
+  },
+  {
+    "id": "m02",
+    "title": "깨진 고정핀",
+    "track": "main",
+    "category": "lateral_thinking",
+    "picarats": 30,
+    "question": "레버가 내려가기 전에 난 균열을 찾는다.\n핀 A의 금은 새 정지 봉인 아래, B의 금은 봉인을 가르며, C에는 금이 없다.\n봉인은 레버 직후에 붙였다. 어느 핀의 금이 먼저 났나?",
+    "svgDiagram": "",
+    "options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answerIndex": 0,
+    "hints": [
+      "덮는 것과 가르는 것을 비교하세요.",
+      "봉인을 가른 금은 봉인이 붙은 뒤에 생길 수 있습니다.",
+      "봉인이 덮고 있는 금을 보세요."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. A의 금은 봉인을 붙이기 전에 이미 있었다.",
+    "rewardClueId": "fracture",
+    "rewardText": "갈라진 고정핀의 금 위에 정지 봉인이 겹친다. 균열이 비상 정지 이전에 발생했다."
+  },
+  {
+    "id": "m03",
+    "title": "돌아오기 전의 영수증",
+    "track": "main",
+    "category": "alibi_logic",
+    "picarats": 35,
+    "question": "영수증은 17:55에 손에서 손으로 전달됐다. 하진은 영수증을 도윤에게 공방에서 줬다.\n도윤은 17:50부터 18:10까지 공방을 비웠다고 했다.\n두 진술이 모두 성립하려면 무엇을 다시 확인해야 할까?",
+    "svgDiagram": "",
+    "options": [
+      "두 사람 중 누군가의 시간 또는 장소 진술",
+      "잔의 온도",
+      "도윤의 점검 날짜"
+    ],
+    "answerIndex": 0,
+    "hints": [
+      "우선 두 진술을 같은 시간축에 두세요.",
+      "영수증은 두 사람이 만나 건넸습니다.",
+      "17:55는 도윤이 공방에 없었다는 구간에 들어갑니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 17:55의 만남과 부재는 같은 장소와 시각에서 동시에 참일 수 없다.",
+    "rewardClueId": "delivery",
+    "rewardText": "하진은 17:55 공방에서 도윤에게 차를 직접 건넸다."
+  },
+  {
+    "id": "m04",
+    "title": "독촉장의 접힌 칸",
+    "track": "main",
+    "category": "spatial_geometry",
+    "picarats": 35,
+    "question": "아래 도식의 각 행과 열은 3칸이다. 위에서 1~3행, 왼쪽에서 1~3열이다.\n편지를 2행을 축으로 접으면 1행 2열에 찍힌 잉크가 반대쪽 칸에 묻는다.\n어느 칸을 읽어야 하는가?",
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 112\" role=\"img\"><rect width=\"320\" height=\"112\" rx=\"8\" fill=\"#f2e5cb\"/><g fill=\"none\" stroke=\"#5f4633\" stroke-width=\"3\"><path d=\"M70 11H250V101H70Z M130 11V101 M190 11V101 M70 41H250 M70 71H250\"/></g></svg>",
+    "options": [
+      "2행 2열",
+      "3행 3열",
+      "3행 2열"
+    ],
+    "answerIndex": 2,
+    "hints": [
+      "반사되는 방향은 위아래입니다.",
+      "열 번호는 그대로입니다.",
+      "1행은 2행의 바로 아래로 갑니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 가운데 행을 기준으로 위와 아래가 뒤집혀 3행 2열에 닿는다.",
+    "rewardClueId": "letter-fragment",
+    "rewardText": "독촉장은 수리비 답변을 요구했다. 점검 중지 지시는 없었다."
+  },
+  {
+    "id": "m05",
+    "title": "배에 탔다고 떠난 것은 아니다",
+    "track": "main",
+    "category": "alibi_logic",
+    "picarats": 40,
+    "question": "승선 마감은 17:57. 부두 일지는 승선 마감 뒤 안개가 걷히기 전에는 출항이 없었다고 한다.\n안개가 걷힌 시각은 18:03이다. 종은 18:00에 멎었다.\n17:57에 배가 떠났다는 주장을 무엇으로 반박할 수 있나?",
+    "svgDiagram": "",
+    "options": [
+      "마감과 출항의 구분 및 18:03 기상 기록",
+      "선착장 좌석 수",
+      "배가 가진 표지의 색"
+    ],
+    "answerIndex": 0,
+    "hints": [
+      "17:57이 무엇의 시각인지 보세요.",
+      "안개가 남아 있는 동안 출항할 수 없었습니다.",
+      "18:03 전 출항이 없었다는 기록을 쓰세요."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 승선 마감은 출항 시각이 아니며, 일지상 출항은 종이 멎은 뒤에만 가능하다.",
+    "rewardClueId": "harbor-log",
+    "rewardText": "안개가 걷힌 18:03까지 출항하지 않았다. 영호의 부두 근무는 17:50부터다."
+  },
+  {
+    "id": "m06",
+    "title": "균형 잡힌 비상 상자",
+    "track": "main",
+    "category": "weighing_crossing",
+    "picarats": 45,
+    "question": "똑같이 생긴 봉인 상자 A·B·C 중 기록철이 든 하나만 더 무겁다.\n천칭에 A와 B를 하나씩 올렸더니 수평이었다.\n상자를 더 열기 전에 어느 봉인을 고를 수 있는가?",
+    "svgDiagram": "",
+    "options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answerIndex": 2,
+    "hints": [
+      "특별한 상자는 한 개뿐입니다.",
+      "A와 B가 같으면 둘 다 특별할 수 없습니다.",
+      "천칭에 올리지 않은 상자를 보세요."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 하나만 더 무거운데 A와 B가 같으니 C에 도윤의 정지 기록이 있다.",
+    "rewardClueId": "lever-note",
+    "rewardText": "18:00 도윤이 종 낙하를 막기 위해 레버를 당겼다고 서명했다."
+  },
+  {
+    "id": "m07",
+    "title": "원본의 분류 기호",
+    "track": "main",
+    "category": "cipher_code",
+    "picarats": 30,
+    "question": "분류표에서 ○는 사본, ▲는 원본, ▪는 미결이다.\n상자에는 왼쪽부터 ○▪, ▲▪, ○라고 적혔다.\n정정을 기다리는 원본 기록은 어느 상자에 있을까?",
+    "svgDiagram": "",
+    "options": [
+      "첫째",
+      "둘째",
+      "셋째"
+    ],
+    "answerIndex": 1,
+    "hints": [
+      "기호를 두 부분으로 나누세요.",
+      "▪만 같다고 원본은 아닙니다.",
+      "▲와 ▪가 동시에 있어야 합니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 원본과 미결 기호가 나란히 있는 둘째 상자가 정정 전 원본 기록의 상자다.",
+    "rewardClueId": "stock-ledger",
+    "rewardText": "원본의 마지막 줄에만 수리비 중복 기입을 표시한 정정란이 있다."
+  },
+  {
+    "id": "m08",
+    "title": "위의 장, 아래의 장",
+    "track": "main",
+    "category": "lateral_thinking",
+    "picarats": 35,
+    "question": "복사지는 위에서 누른 글씨가 아래 장으로만 전사된다.\n유라의 사본에는 원본의 정정선이 없고, 원본에는 사본의 바깥쪽 메모가 없다.\n사본에 없는 정정선만 보고 무엇을 알 수 있나?",
+    "svgDiagram": "",
+    "options": [
+      "사본이 위조됐다",
+      "정정선은 해당 사본을 뜬 뒤 생겼을 수 있다",
+      "사본이 원본보다 반드시 늦다"
+    ],
+    "answerIndex": 1,
+    "hints": [
+      "두 종이는 같은 순간 이후에도 따로 수정할 수 있습니다.",
+      "없는 글씨가 곧 위조 증거는 아닙니다.",
+      "정정선을 나중에 원본에 추가하는 경우를 떠올리세요."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 복사 뒤 원본에만 정정을 하면 사본은 정정선 없이 남는다.",
+    "rewardClueId": "carbon",
+    "rewardText": "유라의 사본 제작 시점은 장부 분실보다 앞서며, 사본에 뒤늦은 정정선이 없다."
+  },
+  {
+    "id": "m09",
+    "title": "잠긴 문의 고리",
+    "track": "main",
+    "category": "spatial_geometry",
+    "picarats": 35,
+    "question": "네 고리가 왼쪽부터 1·2·3·4다. 걸쇠는 이웃한 고리끼리만 직접 잇는다.\n1–2와 3–4에는 걸쇠가 걸려 있다. 손잡이 1을 당기면 4가 함께 움직인다.\n보이지 않는 연결은 어느 쌍 사이인가?",
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 112\" role=\"img\"><rect width=\"320\" height=\"112\" rx=\"8\" fill=\"#f2e5cb\"/><g fill=\"none\" stroke=\"#5f4633\" stroke-width=\"3\"><path d=\"M35 56H285 M55 43V69 M125 43V69 M195 43V69 M265 43V69\"/></g></svg>",
+    "options": [
+      "1–4",
+      "1–3",
+      "2–3"
+    ],
+    "answerIndex": 2,
+    "hints": [
+      "인접한 고리만 걸쇠를 걸 수 있습니다.",
+      "바깥 두 쌍은 이미 연결됐습니다.",
+      "왼쪽 두 고리와 오른쪽 두 고리를 잇는 인접한 쌍은 하나입니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 1–2와 3–4를 연속으로 이으려면 가운데 2–3의 걸쇠가 있어야 한다.",
+    "rewardClueId": "latch",
+    "rewardText": "서진이 빌려준 서고 열쇠를 사용한 기록이 18:10에 남았다."
+  },
+  {
+    "id": "m10",
+    "title": "닫힌 온실의 열쇠",
+    "track": "main",
+    "category": "alibi_logic",
+    "picarats": 40,
+    "question": "온실은 18:09부터 18:20까지 봉인됐다. 잠그기 직전 민호는 안이 비었음을 확인했다.\n지수는 18:10에 온실 안에서 등불을 닦았다고 했다.\n봉인이 한 번도 뜯기지 않았다면 어떤 진술을 다시 물어야 할까?",
+    "svgDiagram": "",
+    "options": [
+      "민호의 장갑 색",
+      "지수의 온실 알리바이",
+      "유라의 도착 시각"
+    ],
+    "answerIndex": 1,
+    "hints": [
+      "봉인 시작 시간과 주장 시간을 비교하세요.",
+      "문을 닫기 전에는 안이 비어 있었습니다.",
+      "18:10에는 빈 온실로 들어갈 수 없었습니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 빈 온실이 봉인된 시간대에 지수가 안에 있었다는 주장은 성립하지 않는다.",
+    "rewardClueId": "schedule",
+    "rewardText": "민호가 빈 온실을 확인해 18:09에 봉인했다. 18:20까지 봉인은 온전했다."
+  },
+  {
+    "id": "m11",
+    "title": "사물함으로 건넌 봉투",
+    "track": "main",
+    "category": "weighing_crossing",
+    "picarats": 45,
+    "question": "복도에는 A→B→C→D 순의 방이 있다. 한 번에 한 문을 지나갈 수 있다.\n배달표에 세 차례 통과, 중간에 돌아서지 않음, 마지막 방 D라고 적혔다.\n봉투를 들고 출발한 방은?",
+    "svgDiagram": "",
+    "options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answerIndex": 0,
+    "hints": [
+      "출발점을 모르면 도착점에서 거꾸로 세어 보세요.",
+      "돌아서지 않았으니 같은 문을 다시 지난 게 아닙니다.",
+      "D에서 세 문을 거꾸로 가면 어디인가요?"
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. D→C→B→A로 세 문을 역추적하면 시작점은 A뿐이다.",
+    "rewardClueId": "locker",
+    "rewardText": "복도 사물함에서 원본 장부와 봉투가 발견됐다."
+  },
+  {
+    "id": "m12",
+    "title": "겹친 서명",
+    "track": "main",
+    "category": "cipher_code",
+    "picarats": 45,
+    "question": "도장은 오른쪽 칸의 사람을 표시한다. 표에 열 이름은 왼쪽부터 유라, 지수, 서진이다.\n원본 봉투의 도장은 유라 칸 바로 오른쪽이고 서진 칸 바로 왼쪽이다.\n두 기록이 가리키는 사람은?",
+    "svgDiagram": "",
+    "options": [
+      "유라",
+      "서진",
+      "지수"
+    ],
+    "answerIndex": 2,
+    "hints": [
+      "열 간격은 한 칸씩입니다.",
+      "유라의 오른쪽과 서진의 왼쪽을 각각 표시하세요.",
+      "두 표시가 가운데 열에서 만납니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 두 기록이 모두 가운데의 지수를 가리킨다.",
+    "rewardClueId": "signature",
+    "rewardText": "원본 봉투는 지수 명의로 맡겼다. 원본의 중복 기입 행에 지수의 정정 서명이 있다."
+  },
+  {
+    "id": "s01",
+    "title": "색 바랜 게시판",
+    "track": "side",
+    "category": "lateral_thinking",
+    "picarats": 20,
+    "question": "게시판 아래 희끗한 사각형만 남았다.\n나무는 햇빛에 짙어지고, 쪽지에 덮인 부분은 옅게 남는다.\n쪽지를 떼었다는 근거가 되는 부분은?",
+    "svgDiagram": "",
+    "options": [
+      "빛에 바랜 기둥",
+      "옅은 사각형",
+      "게시판 못의 재질"
+    ],
+    "answerIndex": 1,
+    "hints": [
+      "노출된 부분과 가려진 부분이 다릅니다.",
+      "못만으로는 무엇이 가려졌는지 알 수 없습니다.",
+      "색이 옅고 쪽지 모양인 부분을 찾으세요."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 가려 있던 사각형이 쪽지의 자리를 보여 준다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s02",
+    "title": "시계공의 네 톱니",
+    "track": "side",
+    "category": "spatial_geometry",
+    "picarats": 30,
+    "question": "도식처럼 톱니 네 개가 직선에서 차례로 맞물려 있다.\n왼쪽 첫 톱니가 시계 방향으로 돈다.\n오른쪽 끝 톱니는 어느 쪽으로 도나?",
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 112\" role=\"img\"><rect width=\"320\" height=\"112\" rx=\"8\" fill=\"#f2e5cb\"/><g fill=\"none\" stroke=\"#5f4633\" stroke-width=\"3\"><path d=\"M79 53H241\"/><circle cx=\"55\" cy=\"53\" r=\"24\"/><circle cx=\"125\" cy=\"53\" r=\"24\"/><circle cx=\"195\" cy=\"53\" r=\"24\"/><circle cx=\"265\" cy=\"53\" r=\"24\"/></g></svg>",
+    "options": [
+      "시계 방향",
+      "움직이지 않음",
+      "반시계 방향"
+    ],
+    "answerIndex": 2,
+    "hints": [
+      "맞물리는 곳마다 회전 방향이 바뀝니다.",
+      "톱니 개수가 아닌 맞물림을 세세요.",
+      "첫 방향에서 반대 방향으로 세 번 바뀝니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 세 번 뒤집히므로 오른쪽 끝은 반시계 방향이다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s03",
+    "title": "찻잔의 알리바이",
+    "track": "side",
+    "category": "lateral_thinking",
+    "picarats": 20,
+    "question": "방금 들어온 손님이 식은 차를 받았다.\n김이 보이지 않으니 손님이 오래 앉아 있었다는 말이 나왔다.\n찻잔과 손님의 시간 중 무엇을 연결할 정보가 빠졌나?",
+    "svgDiagram": "",
+    "options": [
+      "찻잔의 가격",
+      "따르기 전 차의 온도와 차를 받은 시각",
+      "손님의 자리 번호"
+    ],
+    "answerIndex": 1,
+    "hints": [
+      "김은 현재 온도에 관한 정보입니다.",
+      "차는 따르기 전부터 식을 수 있습니다.",
+      "언제 어떤 온도의 차를 받았는지가 빠졌습니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 차가 식었다는 사실만으로 손님의 체류 시간을 알 수 없다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s04",
+    "title": "두 사람의 쪽지",
+    "track": "side",
+    "category": "alibi_logic",
+    "picarats": 30,
+    "question": "A와 B 중 한 명만 창고에 갔다. A는 “나는 가지 않았다”, B는 “A가 갔다”라고 했다.\n두 진술 중 하나만 참이다. 진짜 방문자는?",
+    "svgDiagram": "",
+    "options": [
+      "A",
+      "B",
+      "결정할 수 없다"
+    ],
+    "answerIndex": 2,
+    "hints": [
+      "A가 갔을 때 두 문장의 값을 확인하세요.",
+      "B가 갔을 때도 정확히 하나가 참인지 보세요.",
+      "두 경우 모두 조건을 만족합니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. A가 갔다면 B의 진술이, B가 갔다면 A의 진술이 참이다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s05",
+    "title": "좌우가 바뀐 계단표",
+    "track": "side",
+    "category": "cipher_code",
+    "picarats": 25,
+    "question": "계단표는 거울에만 보인다. 거울에는 순서대로 파랑, 회색, 녹색이 보인다.\n열쇠표는 실제 왼쪽 끝에 있다. 무슨 색인가?",
+    "svgDiagram": "",
+    "options": [
+      "파랑",
+      "녹색",
+      "회색"
+    ],
+    "answerIndex": 1,
+    "hints": [
+      "거울은 문제에서 가로 순서를 뒤집습니다.",
+      "가운데 색은 그대로입니다.",
+      "실제 왼쪽 끝이 거울 오른쪽 끝입니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 거울 오른쪽 끝의 녹색이 실제 왼쪽이다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s06",
+    "title": "부둣가의 한쪽 저울",
+    "track": "side",
+    "category": "weighing_crossing",
+    "picarats": 35,
+    "question": "A·B·C·D 네 봉투 중 하나만 가볍다. A와 B를 한 접시, C와 D를 다른 접시에 올리니 왼쪽이 오른다.\n왼쪽에는 A와 B를 올렸다. 다음 한 번으로 가벼운 봉투를 찾는 비교는?",
+    "svgDiagram": "",
+    "options": [
+      "B와 C",
+      "C와 D",
+      "A와 B"
+    ],
+    "answerIndex": 2,
+    "hints": [
+      "올라가는 쪽이 가볍습니다.",
+      "후보는 A와 B뿐입니다.",
+      "후보끼리 비교해 더 올라간 접시를 보세요."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. A와 B만 남으므로 둘을 직접 달면 어느 쪽이 가벼운지 정해진다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s07",
+    "title": "온실에서 잃은 칸",
+    "track": "side",
+    "category": "spatial_geometry",
+    "picarats": 30,
+    "question": "3×3 지도에서 관리인은 왼쪽 위 칸에 있었다.\n동쪽 두 칸, 남쪽 한 칸, 서쪽 한 칸을 움직였다.\n마지막으로 밟은 칸은?",
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 112\" role=\"img\"><rect width=\"320\" height=\"112\" rx=\"8\" fill=\"#f2e5cb\"/><g fill=\"none\" stroke=\"#5f4633\" stroke-width=\"3\"><path d=\"M70 11H250V101H70Z M130 11V101 M190 11V101 M70 41H250 M70 71H250\"/></g></svg>",
+    "options": [
+      "가운데",
+      "왼쪽 아래",
+      "오른쪽 가운데"
+    ],
+    "answerIndex": 0,
+    "hints": [
+      "왼쪽 위에서 시작합니다.",
+      "동쪽은 오른쪽, 남쪽은 아래입니다.",
+      "오른쪽 가운데에서 왼쪽으로 한 칸 갑니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 가로는 오른쪽으로 한 칸, 세로는 아래로 한 칸 이동해 가운데다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s08",
+    "title": "선술집의 방문부",
+    "track": "side",
+    "category": "alibi_logic",
+    "picarats": 35,
+    "question": "민호는 영호보다 먼저 왔고 나리는 영호보다 늦었다.\n세 사람이 모두 한 번씩, 다른 시각에 왔다.\n가운데 시각에 온 사람은?",
+    "svgDiagram": "",
+    "options": [
+      "민호",
+      "나리",
+      "영호"
+    ],
+    "answerIndex": 2,
+    "hints": [
+      "두 문장에 공통으로 나오는 사람을 찾으세요.",
+      "나리는 가장 뒤에 놓입니다.",
+      "민호와 나리 사이에 영호가 있습니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 민호→영호→나리의 순서뿐이므로 가운데는 영호다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s09",
+    "title": "고서점의 빗금",
+    "track": "side",
+    "category": "cipher_code",
+    "picarats": 25,
+    "question": "암호 규칙: 빗금 하나는 바로 다음 글자 하나를 지운다.\n봉투에는 “유/나라”라고 적혀 있다.\n남는 이름은?",
+    "svgDiagram": "",
+    "options": [
+      "유나",
+      "유라",
+      "나라"
+    ],
+    "answerIndex": 1,
+    "hints": [
+      "빗금 바로 뒤의 글자만 보세요.",
+      "빗금 앞 글자를 지우는 규칙이 아닙니다.",
+      "나를 지운 뒤 남은 두 글자를 붙이세요."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 빗금과 그 다음 글자인 나가 사라져 유라가 된다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s10",
+    "title": "분수대의 반쪽 그림",
+    "track": "side",
+    "category": "spatial_geometry",
+    "picarats": 30,
+    "question": "3×3 도식에서 왼쪽 위와 왼쪽 아래만 파랗다.\n가운데 열을 접는 선으로 생각하고, 양쪽이 거울 대칭이 되게 두 칸을 더 칠한다.\n어느 칸에 칠하는가?",
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 112\" role=\"img\"><rect width=\"320\" height=\"112\" rx=\"8\" fill=\"#f2e5cb\"/><g fill=\"none\" stroke=\"#5f4633\" stroke-width=\"3\"><path d=\"M70 11H250V101H70Z M130 11V101 M190 11V101 M70 41H250 M70 71H250\"/></g></svg>",
+    "options": [
+      "가운데 위·아래",
+      "오른쪽 가운데·아래",
+      "오른쪽 위·아래"
+    ],
+    "answerIndex": 2,
+    "hints": [
+      "같은 행에 짝이 생깁니다.",
+      "접는 축 위의 칸은 짝이 필요 없습니다.",
+      "왼쪽 끝의 짝은 같은 줄 오른쪽 끝입니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 위·아래 행은 유지되고 열만 반사되므로 오른쪽 위·아래다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s11",
+    "title": "같이 탈 수 없는 짐",
+    "track": "side",
+    "category": "weighing_crossing",
+    "picarats": 45,
+    "question": "짐꾼과 짐 하나만 보트에 탄다.\n짐꾼 없이 고양이와 새를, 또는 새와 곡식을 같은 기슭에 남겨 두면 안 된다.\n첫 항해에 무엇을 실어야 하는가?",
+    "svgDiagram": "",
+    "options": [
+      "곡식",
+      "고양이",
+      "새"
+    ],
+    "answerIndex": 2,
+    "hints": [
+      "반대편보다 출발점에 남는 두 짐을 보세요.",
+      "고양이나 곡식을 먼저 옮기면 새와 위험한 짝이 남습니다.",
+      "새를 싣고 가면 고양이와 곡식만 남습니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 새를 먼저 옮겨야 출발점에 위험한 짝이 남지 않는다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s12",
+    "title": "기록관의 두 번째 장",
+    "track": "side",
+    "category": "lateral_thinking",
+    "picarats": 30,
+    "question": "봉투 안에 2쪽만 있다. 기록관은 1쪽이 반드시 도난당했다고 한다.\n이 서고는 표지를 1쪽으로 세고, 봉투는 표지 없는 본문만 보관한다.\n무슨 설명이 가능한가?",
+    "svgDiagram": "",
+    "options": [
+      "1쪽은 원래 표지에 있었다",
+      "2쪽만 훔친 적이 있다",
+      "모든 쪽은 빠짐없이 봉투에 있다"
+    ],
+    "answerIndex": 0,
+    "hints": [
+      "쪽 번호와 보관 규칙은 별개입니다.",
+      "표지가 번호에 들어갑니다.",
+      "1쪽을 요구하는 위치가 잘못됐습니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 1쪽은 원래 표지일 수 있으므로 본문 봉투의 첫 장이 2쪽이어도 도난을 뜻하지 않는다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s13",
+    "title": "두 서랍의 그림자",
+    "track": "side",
+    "category": "alibi_logic",
+    "picarats": 40,
+    "question": "A의 메모는 “기록은 B에”, B의 메모는 “기록은 B에 없다”다.\n정확히 하나만 참이고 기록은 A나 B에 있다.\n이 메모들로 기록 위치를 알 수 있나?",
+    "svgDiagram": "",
+    "options": [
+      "A에 있다",
+      "B에 있다",
+      "알 수 없다"
+    ],
+    "answerIndex": 2,
+    "hints": [
+      "두 문장은 서로 반대입니다.",
+      "기록이 어느 서랍에 있든 한 문장은 참입니다.",
+      "둘 중 하나만 참이라는 조건에는 추가 정보가 없습니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 항상 한 문장만 참인 쌍이므로 이 조건은 위치를 가려내지 못한다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s14",
+    "title": "항구의 물통",
+    "track": "side",
+    "category": "weighing_crossing",
+    "picarats": 40,
+    "question": "한 번에 물통 하나만 돌려놓을 수 있다. 3L 통은 가득, 5L 통은 비어 있다.\n눈금은 없고 물을 버리지 않는다. 5L 통에 정확히 3L를 담는 가장 짧은 방법은?",
+    "svgDiagram": "",
+    "options": [
+      "가득 찬 작은 통을 큰 통에 모두 붓는다",
+      "큰 통을 먼저 가득 채운다",
+      "작은 통의 반만 붓는다"
+    ],
+    "answerIndex": 0,
+    "hints": [
+      "작은 통에 이미 원하는 양이 있습니다.",
+      "새로 3L를 만들어 낼 필요는 없습니다.",
+      "처음부터 있는 3L를 통째로 옮기세요."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 가득 찬 작은 통의 물은 정확히 3L라 한 번에 옮길 수 있다.",
+    "rewardClueId": null,
+    "rewardText": null
+  },
+  {
+    "id": "s15",
+    "title": "지워진 표지의 약속",
+    "track": "side",
+    "category": "cipher_code",
+    "picarats": 35,
+    "question": "암호표에서 북=▲, 동=▶, 남=▼, 서=◀다.\n암호 쪽지에는 ▲▶▼가 있다. 끝에서부터 읽으라는 표시가 있다.\n이동 순서는?",
+    "svgDiagram": "",
+    "options": [
+      "북·동·남",
+      "남·동·북",
+      "남·서·북"
+    ],
+    "answerIndex": 1,
+    "hints": [
+      "각 기호는 하나의 방향입니다.",
+      "읽는 순서를 바꾸되 기호 자체는 뒤집지 않습니다.",
+      "▼부터 읽고 가운데 ▶를 지나 ▲로 끝냅니다."
+    ],
+    "laytonExplanation": "실마리가 풀렸군요. 끝에서 읽으면 ▼▶▲이므로 남·동·북이다.",
+    "rewardClueId": null,
+    "rewardText": null
+  }
+]

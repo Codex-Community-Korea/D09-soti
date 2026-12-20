@@ -1,0 +1,80 @@
+.title-screen {
+  position: absolute;
+  z-index: 10;
+  inset: 0;
+  isolation: isolate;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 1rem clamp(2rem, 10vh, 7rem);
+  color: #ebe0c8;
+  background: #182027;
+  text-align: center;
+}
+.title-screen::before, .title-screen::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+}
+.title-screen::before {
+  background: url('/assets/village/clocktown.png') center top / cover no-repeat;
+  image-rendering: pixelated;
+  filter: brightness(.82) saturate(.82);
+}
+.title-screen::after {
+  background: linear-gradient(180deg, #19222814 25%, #151a2460 49%, #181b21df 74%, #13171beb);
+}
+.story-logo {
+  text-shadow: 0 2px #432f29, 0 5px 12px #08090be0;
+}
+.story-logo h1 {
+  margin: .08em 0 .13em;
+  padding-inline-start: .18em;
+  font: 700 clamp(2.75rem, 9vw, min(7rem, 17vh))/1.16 var(--serif);
+  letter-spacing: .18em;
+  color: #f0dfbb;
+  text-shadow: 2px 2px #6f5641, 4px 4px #241f24, 0 6px 16px #08090b;
+}
+.story-tag {
+  font-size: clamp(.87rem, 2.2vw, 1.2rem);
+  letter-spacing: .13em;
+  word-break: keep-all;
+}
+.story-english {
+  font: 600 clamp(.72rem, 1.8vw, .92rem)/1.4 Georgia, serif;
+  letter-spacing: .43em;
+  padding-inline-start: .43em;
+  color: #dbc29a;
+}
+.title-screen button {
+  position: relative;
+  margin-top: clamp(1.4rem, 5vh, 3rem);
+  padding: .65rem 1rem .65rem 1.7rem;
+  border: 0;
+  background: transparent;
+  color: #f4e2bf;
+  text-shadow: 0 2px #3f2a22, 0 3px 9px #08090b;
+  font: 600 clamp(.95rem, 2vw, 1.2rem)/1.45 var(--serif);
+  letter-spacing: .16em;
+}
+.title-screen button::before {
+  content: "";
+  position: absolute;
+  left: .45rem;
+  top: calc(50% - 5px);
+  width: 8px;
+  height: 10px;
+  background: #d6a667;
+  clip-path: polygon(0 0,25% 0,25% 20%,50% 20%,50% 40%,100% 40%,100% 60%,50% 60%,50% 80%,25% 80%,25% 100%,0 100%);
+}
+.title-screen button:hover { color: #fff6df; }
+.title-screen button:focus-visible { outline: 0; text-decoration: underline; text-underline-offset: .45em; }
+@media (max-height: 420px) {
+  .title-screen { padding-bottom: 1rem; }
+  .story-logo h1 { font-size: clamp(2rem, 14vh, 3.5rem); }
+  .title-screen button { margin-top: .65rem; }
+}

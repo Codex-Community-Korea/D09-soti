@@ -1,0 +1,134 @@
+/* Folios use the same ink, gilt edge and dark blue cloth as the cover. */
+.track-game .track-dialog {
+  --cloth:#1c3039; --seal:#832e26; --paper:#fcf0d5;
+  font-family:var(--serif); word-break:keep-all; overflow-wrap:anywhere;
+  overscroll-behavior:contain;
+}
+.track-game .track-dialog :is(button,summary) { touch-action:manipulation; }
+.track-game .track-dialog :is(button,summary):focus-visible { outline:3px solid #a4531c; outline-offset:2px; }
+.track-game .track-dialog summary { cursor:pointer; padding:.4rem 0; }
+.track-game .track-dialog .primary,.track-game .track-dialog button[aria-pressed=true] {
+  color:#fff2d5; background:var(--cloth); border-color:#ae8851;
+  box-shadow:inset 0 0 0 2px var(--cloth),inset 0 0 0 3px #ae8851;
+}
+.track-game .track-dialog button.primary { min-height:44px; padding:.65rem 1.1rem; }
+.track-game .dialogue-dialog .portrait::after { content:none }
+.witness-motion,.lead-slip,.story-count,.archive blockquote {
+  margin-top:.65rem; border-left:2px solid #926532; padding:.35rem .75rem;
+  color:#644631; background:#fff7e167; font-size:.93rem;
+}
+.witness-motion::before {content:'관찰　';font-weight:700; color:#823521}
+.archive { margin-bottom:.8rem; }
+.archive :is(details,blockquote) {margin:.3rem 0 .35rem .75rem;}
+.track-game .dialog-notice, .track-game .toast {
+  animation:note-arrival .4s both; background:#ffefc6; color:#44301c;
+  border-left:4px solid #905239;
+}
+@keyframes note-arrival {from{opacity:0;transform:translateY(14px) rotate(-1.2deg)}}
+.track-game .direction-choice {margin-top:1rem}
+.direction-choice label {display:block; margin-block:.65rem;}
+.direction-choice p {font-size:.88rem;}
+.track-game .field-location {max-width:min(35rem,calc(96vw - 245px))}
+.track-game .field-wallet {pointer-events:auto;}
+.scene-prop {position:absolute; bottom:87%;left:50%;transform:translateX(-50%); width:clamp(72px,10vw,125px);
+  pointer-events:none;filter:drop-shadow(2px 5px 3px #1b0a0466);}
+.track-game .village-entity .scene-prop {width:83px}
+.track-game .atlas i {pointer-events:none}
+.track-game .atlas-pin {
+  transform:translate(-50%,-50%);position:absolute; padding:0; border-radius:50%;
+  width:25px;height:25px; font:bold 14px Georgia; background:#19303a;color:#ffeaad;
+  border:1px solid #fff0b8;box-shadow:0 1px 4px #211307;
+}
+.track-game .atlas-pin:hover {background:#823626;}
+.track-game .atlas-destinations b {color:#88452b;font-family:Georgia}
+.track-game .evidence-sketches {gap:.45rem; margin-block:.75rem}
+.track-game .evidence-sketches button {
+  display:flex; min-width:0; width:100%; gap:.6rem; margin:0; padding:.6rem;
+  align-items:center;text-align:left; font-size:.9rem; line-height:1.4;
+  background:linear-gradient(120deg,#fff4de,#e9d6b5);color:#412c20;
+}
+.track-game .evidence-sketches svg {flex:none; width:42px; stroke:currentColor;}
+.track-game .case-puzzle {margin:1rem 0}
+.watch-slip,.manifest,.seal-desk,.trace-dial,.music-roll {
+  border:1px solid #b3976a; background:var(--paper); padding:.65rem; box-shadow:0 2px 4px #4a2d1022;
+}
+.watch-slip {display:grid;grid-template-columns:1fr 1fr;padding:0; text-align:center}
+.watch-slip div {padding:.7rem .2rem;}
+.watch-slip div+div {border-left:2px dashed #b29162;}
+.watch-slip strong {display:block;margin-top:.25rem;color:var(--seal);font-size:1.12rem}
+.case-answers {display:grid;gap:.4rem;margin-top:.65rem;}
+.case-answers button {text-align:left; min-height:44px}
+.track-game .manifest {padding:.3rem; font-size:.92rem}
+.track-game .manifest > * {display:grid;grid-template-columns:1fr 1.2fr 1fr;align-items:stretch;width:100%;padding:0; text-align:left}
+.track-game .manifest > div {background:#624838; color:#fff3d3}
+.track-game .manifest > button {background:none;box-shadow:none;border:0;border-bottom:1px solid #be9d68;border-radius:0;min-height:44px;}
+.track-game .manifest > button[aria-pressed=true] {background:#2b4145;box-shadow:none}
+.manifest > * > * {display:flex;align-items:center; padding:.65rem .4rem}
+.manifest > * > *+* {border-left:1px solid #bd965875;}
+.manifest button:hover {text-decoration:underline}
+.trace-dial {text-align:center; display:grid;gap:.6rem}
+.trace-dial svg {width:200px;margin:auto}
+.trace-dial input {display:block; max-width:100%;margin:.4rem auto;padding:.45rem; border:1px solid #a67b41; text-align:center;}
+.seal-desk {display:grid;gap:.75rem;text-align:center;}
+.seal-desk > div {display:flex;gap:.6rem;justify-content:center;align-items:center;flex-wrap:wrap}
+.seal-desk button {flex:1;padding:.55rem .15rem;}
+.wax-print {
+  display:grid;grid-template-columns:repeat(3,1fr); padding:.5em; align-items:center; justify-items:center;
+  width:5em; font-size:clamp(14px,2.5vw,21px);line-height:1.4;
+  border-radius:25%;margin:0 auto .35rem; background:radial-gradient(#ae4a39,#7d2c29);
+  color:#ffdfae;box-shadow:inset 0 0 0 3px #68201f,inset 0 0 0 4px #d8865e;
+}
+.seal-desk > div:first-child .wax-print {margin:0}
+.music-roll { display:flex; gap:.3rem;margin-bottom:.6rem; }
+.music-roll button {position:relative;flex:1; height:8.4rem; display:grid;align-items:end;background:repeating-linear-gradient(transparent 0 13px,#c1a377 13px 14px)}
+.note-pin {position:absolute;left:50%;transform:translateX(-50%); width:1.65rem;line-height:1.65rem; border-radius:50%;background:#933b2d;color:#fff2c5}
+.music-roll button[data-playing=true] .note-pin {box-shadow:0 0 0 5px #f8c752,0 0 24px #ffc650}
+.track-dialog.final-hearing {width:min(95vw,920px)}
+.hearing-columns {display:grid;grid-template-columns:1fr 1.15fr;gap:1.25rem;margin:.75rem 0;}
+.hearing-columns > section {min-width:0}
+.hearing-columns > section+section {border-left:1px solid #bd9562;padding-left:1rem}
+.track-game .accusation {min-width:0}
+.track-game .accusation .statement {margin:.4rem 0;min-height:42px}
+.track-game .accusation .story-count {font-size:.85rem}
+.track-game .accusation .primary {display:block;margin:1rem 0 0 auto;}
+.track-game .belfry-ending {
+  width:min(94vw,660px); background:linear-gradient(160deg,#253b44,#111a22 85%);
+  color:#f9e9c8;box-shadow:0 18px 65px #04090d99,inset 0 0 0 5px #142029,inset 0 0 0 6px #b18d56;
+}
+.belfry-ending::backdrop {background:#0a1218da}
+.track-game .belfry-ending .dialog-heading,.track-game .belfry-ending .icon-button {color:#e8c58b;}
+.case-ending {display:grid;gap:1.1rem;font-size:1.04rem;line-height:1.9;outline:none}
+.case-ending .last-voice {text-align:center; color:#ffdda2;font-size:1.4rem;}
+.case-ending .primary {justify-self:center;}
+.case-ending details p {margin-top:.85rem}
+.reply-to-roll {animation:roll-reply 1.1s ease-out both}
+@keyframes roll-reply {from{opacity:.16;transform:translateY(5px)}}
+.dawn {height:clamp(95px,21vh,184px);position:relative;
+  background:linear-gradient(transparent 60%,#121c23),url('/assets/village/clocktown.png') center 38% / cover;
+  animation:lamplight 3.5s ease both;overflow:hidden;}
+@keyframes lamplight {from {filter:brightness(.23) saturate(.6)}to{filter:brightness(1.22)}}
+.dawn i {position:absolute;width:7px;height:7px;background:#fff5d3;border-radius:50%;box-shadow:0 0 12px 7px #ffaf4c,0 0 50px 15px #ff9d2eb0;animation:lamplight 1s both;}
+.dawn i:nth-child(1) {left:19%;top:50%}
+.dawn i:nth-child(2) {left:37%;top:34%;animation-delay:.42s}
+.dawn i:nth-child(3) {left:50%;top:55%;animation-delay:.8s}
+.dawn i:nth-child(4) {left:69%;top:45%;animation-delay:1.1s}
+.dawn i:nth-child(5) {left:82%;top:23%;animation-delay:1.55s}
+@media(max-width:800px) {
+  .track-game .field-location {max-width:calc(97vw - 183px)}
+  .track-game .field-location p,.track-game .village-instructions,.track-game .world-controls button span {font-size:13px}
+  .track-game .world-controls button {min-width:42px;height:44px}
+  .track-game .atlas-pin {display:none}
+  .hearing-columns {grid-template-columns:1fr;gap:.25rem}
+  .hearing-columns > section+section {border-left:none; padding-left:0}
+}
+@media(max-width:520px) {
+  .track-game .evidence-sketches button {flex-direction:column;font-size:.84rem;text-align:center;padding:.45rem}
+  .track-game .evidence-sketches svg {width:34px}
+  .track-game .manifest {font-size:13px}
+  .manifest > * > * {padding:.6rem .2rem;}
+  .track-game .village-toolbar {flex-wrap:wrap; gap:3px;}
+  .track-game .field-wallet {bottom:96px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .track-game :is(.dawn,.dawn i,.dialog-notice,.toast,.reply-to-roll) {animation:none}
+}

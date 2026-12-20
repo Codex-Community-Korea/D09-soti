@@ -1,0 +1,32 @@
+[
+  {
+    "id": "puz_004",
+    "title": "톱니의 방향",
+    "question": "왼쪽 고정 기어가 시계 방향으로 돈다. 맞물린 세 기어를 눌러 각각의 회전 방향을 맞춰라.",
+    "category": "mechanism",
+    "answerType": "text_input",
+    "picarats": 15,
+    "correctAnswer": "010",
+    "hints": [
+      "맞닿은 톱니는 서로를 밀어낸다.",
+      "첫 번째 가동 기어는 반시계 방향이다.",
+      "반시계 → 시계 → 반시계 순서로 맞추자."
+    ],
+    "laytonExplanation": "맞물릴 때마다 회전 방향이 바뀐다. 나선 계단의 빗장이 풀렸다."
+  },
+  {
+    "id": "puz_005",
+    "title": "세 자리 보석함",
+    "question": "세 자리 숫자의 합은 12다. 가운데 숫자는 첫째의 두 배이고 마지막은 첫째보다 4 크다.",
+    "category": "logic",
+    "answerType": "text_input",
+    "picarats": 15,
+    "correctAnswer": "246",
+    "hints": [
+      "첫째 숫자를 기준으로 생각하자.",
+      "합에서 마지막 자리의 차이 4를 빼면 첫째 숫자의 네 배다.",
+      "첫째는 2다. 나머지 두 자리를 계산하자."
+    ],
+    "laytonExplanation": "2 + 4 + 6 = 12. 뚜껑 안에는 백합 무늬 가문의 인장이 있다."
+  }
+]

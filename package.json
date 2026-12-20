@@ -1,0 +1,24 @@
+{
+  "name": "subtext-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env node_modules/vite/bin/vite.js --host 127.0.0.1",
+    "dev": "npm start",
+    "build": "vite build",
+    "preview": "node --env-file-if-exists=.env node_modules/vite/bin/vite.js preview --host 127.0.0.1",
+    "start:legacy": "node --env-file-if-exists=.env server.js",
+    "puzzles": "node scripts/puzzle_factory.js",
+    "validate": "node scripts/validate_story.js && node scripts/validate_track3.js",
+    "sandbox:cli": "node --env-file-if-exists=.env scripts/dialogue_sandbox.js",
+    "check": "npm run validate && npm run build"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

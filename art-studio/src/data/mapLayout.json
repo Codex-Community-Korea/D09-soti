@@ -1,0 +1,558 @@
+{
+  "width": 800,
+  "height": 500,
+  "start": {
+    "zone": "plaza",
+    "x": 400,
+    "y": 345
+  },
+  "zones": {
+    "plaza": {
+      "name": "중앙 광장",
+      "shortName": "광장",
+      "art": "plaza",
+      "description": "분수의 물소리를 따라 네 갈래 골목이 열립니다.",
+      "illustration": "a circular stone fountain in a village square with amber roofs",
+      "palette": [
+        "#79875a",
+        "#bdb387",
+        "#a36643"
+      ],
+      "mini": [
+        128,
+        122
+      ],
+      "terrain": [
+        {
+          "x": 128,
+          "y": 96,
+          "w": 187,
+          "h": 88,
+          "kind": "house"
+        },
+        {
+          "x": 505,
+          "y": 82,
+          "w": 165,
+          "h": 98,
+          "kind": "house"
+        },
+        {
+          "x": 53,
+          "y": 340,
+          "w": 212,
+          "h": 125,
+          "kind": "garden"
+        },
+        {
+          "x": 547,
+          "y": 336,
+          "w": 204,
+          "h": 126,
+          "kind": "garden"
+        },
+        {
+          "x": 357,
+          "y": 203,
+          "w": 86,
+          "h": 86,
+          "kind": "fountain"
+        }
+      ],
+      "npcs": [
+        {
+          "id": "eunseo",
+          "x": 487,
+          "y": 318
+        }
+      ],
+      "objects": [
+        {
+          "id": "fountain",
+          "label": "분수대",
+          "x": 399,
+          "y": 258,
+          "icon": "spark",
+          "approachX": 455,
+          "approachY": 258
+        },
+        {
+          "id": "board",
+          "label": "마을 게시판",
+          "x": 250,
+          "y": 208,
+          "icon": "board",
+          "approachX": 250,
+          "approachY": 208
+        }
+      ],
+      "exits": [
+        {
+          "side": "n",
+          "to": "tower",
+          "x": 400,
+          "y": 14,
+          "entryX": 400,
+          "entryY": 46
+        },
+        {
+          "side": "e",
+          "to": "estate",
+          "x": 786,
+          "y": 250,
+          "entryX": 754,
+          "entryY": 250
+        },
+        {
+          "side": "w",
+          "to": "harbor",
+          "x": 14,
+          "y": 250,
+          "entryX": 46,
+          "entryY": 250
+        },
+        {
+          "side": "s",
+          "to": "oldtown",
+          "x": 400,
+          "y": 486,
+          "entryX": 400,
+          "entryY": 454
+        }
+      ]
+    },
+    "tower": {
+      "name": "낡은 시계탑 거리",
+      "shortName": "시계탑 거리",
+      "art": "clocktower",
+      "description": "벽돌 공방을 지나 오래된 시계탑의 계단으로 이어집니다.",
+      "illustration": "a tall clocktower with a brass clock face and cobbled artisan street",
+      "palette": [
+        "#777e6d",
+        "#c1a887",
+        "#76624b"
+      ],
+      "mini": [
+        128,
+        70
+      ],
+      "terrain": [
+        {
+          "x": 73,
+          "y": 100,
+          "w": 220,
+          "h": 148,
+          "kind": "house"
+        },
+        {
+          "x": 480,
+          "y": 75,
+          "w": 160,
+          "h": 140,
+          "kind": "clock"
+        },
+        {
+          "x": 70,
+          "y": 346,
+          "w": 204,
+          "h": 115,
+          "kind": "garden"
+        },
+        {
+          "x": 541,
+          "y": 321,
+          "w": 213,
+          "h": 113,
+          "kind": "house"
+        }
+      ],
+      "npcs": [
+        {
+          "id": "doyun",
+          "x": 487,
+          "y": 258
+        }
+      ],
+      "objects": [
+        {
+          "id": "clockwork",
+          "label": "시계공 공방",
+          "x": 299,
+          "y": 263,
+          "icon": "gear",
+          "approachX": 299,
+          "approachY": 263
+        },
+        {
+          "id": "pin",
+          "label": "골목의 반짝임",
+          "x": 290,
+          "y": 329,
+          "icon": "spark",
+          "approachX": 290,
+          "approachY": 329
+        }
+      ],
+      "exits": [
+        {
+          "side": "s",
+          "to": "plaza",
+          "x": 400,
+          "y": 486,
+          "entryX": 400,
+          "entryY": 454
+        },
+        {
+          "side": "n",
+          "to": "attic",
+          "x": 400,
+          "y": 14,
+          "entryX": 400,
+          "entryY": 46,
+          "lock": "attic"
+        }
+      ]
+    },
+    "estate": {
+      "name": "붉은 벽돌 저택",
+      "shortName": "저택",
+      "art": "mansion",
+      "description": "붉은 저택 앞 자갈길과 낮은 생울타리가 이어집니다.",
+      "illustration": "a red brick manor and elegant greenhouse on an autumn hill",
+      "palette": [
+        "#758258",
+        "#c8ad8c",
+        "#a45849"
+      ],
+      "mini": [
+        211,
+        122
+      ],
+      "terrain": [
+        {
+          "x": 258,
+          "y": 81,
+          "w": 299,
+          "h": 170,
+          "kind": "manor"
+        },
+        {
+          "x": 582,
+          "y": 97,
+          "w": 150,
+          "h": 113,
+          "kind": "glass"
+        },
+        {
+          "x": 210,
+          "y": 350,
+          "w": 250,
+          "h": 100,
+          "kind": "garden"
+        },
+        {
+          "x": 518,
+          "y": 349,
+          "w": 200,
+          "h": 119,
+          "kind": "garden"
+        }
+      ],
+      "npcs": [
+        {
+          "id": "myeongju",
+          "x": 467,
+          "y": 294
+        },
+        {
+          "id": "seojin",
+          "x": 341,
+          "y": 309
+        }
+      ],
+      "objects": [
+        {
+          "id": "parlor",
+          "label": "응접실 앞 우편함",
+          "x": 235,
+          "y": 277,
+          "icon": "mail",
+          "approachX": 235,
+          "approachY": 277
+        },
+        {
+          "id": "greenhouse",
+          "label": "온실 입구",
+          "x": 592,
+          "y": 234,
+          "icon": "spark",
+          "approachX": 592,
+          "approachY": 234
+        }
+      ],
+      "exits": [
+        {
+          "side": "w",
+          "to": "plaza",
+          "x": 14,
+          "y": 250,
+          "entryX": 46,
+          "entryY": 250
+        }
+      ]
+    },
+    "harbor": {
+      "name": "안개 낀 항구",
+      "shortName": "항구",
+      "art": "harbor",
+      "description": "안개 너머로 잔잔한 수면과 젖은 부두가 보입니다.",
+      "illustration": "a misty harbor with lanterns, a wooden pier and moored sailing boats",
+      "palette": [
+        "#768884",
+        "#b7aa8b",
+        "#6f624e"
+      ],
+      "mini": [
+        45,
+        122
+      ],
+      "terrain": [
+        {
+          "x": 22,
+          "y": 15,
+          "w": 218,
+          "h": 470,
+          "kind": "water"
+        },
+        {
+          "x": 302,
+          "y": 81,
+          "w": 190,
+          "h": 103,
+          "kind": "house"
+        },
+        {
+          "x": 565,
+          "y": 73,
+          "w": 173,
+          "h": 115,
+          "kind": "house"
+        },
+        {
+          "x": 545,
+          "y": 335,
+          "w": 209,
+          "h": 129,
+          "kind": "house"
+        }
+      ],
+      "npcs": [
+        {
+          "id": "yeongho",
+          "x": 413,
+          "y": 209
+        },
+        {
+          "id": "nari",
+          "x": 336,
+          "y": 329
+        }
+      ],
+      "objects": [
+        {
+          "id": "warehouse",
+          "label": "창고 앞 나무 상자",
+          "x": 519,
+          "y": 226,
+          "icon": "crate",
+          "approachX": 519,
+          "approachY": 226
+        },
+        {
+          "id": "pier",
+          "label": "선착장 등불",
+          "x": 264,
+          "y": 279,
+          "icon": "spark",
+          "approachX": 264,
+          "approachY": 279
+        }
+      ],
+      "exits": [
+        {
+          "side": "e",
+          "to": "plaza",
+          "x": 786,
+          "y": 250,
+          "entryX": 754,
+          "entryY": 250
+        }
+      ]
+    },
+    "oldtown": {
+      "name": "구시가지 골동품점",
+      "shortName": "구시가지",
+      "art": "antique",
+      "description": "찻집과 고서점 사이에 좁은 돌길이 굽이칩니다.",
+      "illustration": "an antique shop with warm bow windows and a tea terrace",
+      "palette": [
+        "#807b56",
+        "#c2ae8c",
+        "#9d6649"
+      ],
+      "mini": [
+        128,
+        180
+      ],
+      "terrain": [
+        {
+          "x": 89,
+          "y": 114,
+          "w": 230,
+          "h": 124,
+          "kind": "house"
+        },
+        {
+          "x": 484,
+          "y": 103,
+          "w": 195,
+          "h": 137,
+          "kind": "house"
+        },
+        {
+          "x": 63,
+          "y": 333,
+          "w": 221,
+          "h": 114,
+          "kind": "house"
+        },
+        {
+          "x": 510,
+          "y": 348,
+          "w": 234,
+          "h": 113,
+          "kind": "garden"
+        }
+      ],
+      "npcs": [
+        {
+          "id": "hajin",
+          "x": 464,
+          "y": 297
+        },
+        {
+          "id": "yura",
+          "x": 332,
+          "y": 269
+        }
+      ],
+      "objects": [
+        {
+          "id": "tea",
+          "label": "테라스 찻잔",
+          "x": 505,
+          "y": 291,
+          "icon": "tea",
+          "approachX": 505,
+          "approachY": 291
+        },
+        {
+          "id": "books",
+          "label": "고서점 진열대",
+          "x": 294,
+          "y": 303,
+          "icon": "board",
+          "approachX": 294,
+          "approachY": 303
+        }
+      ],
+      "exits": [
+        {
+          "side": "n",
+          "to": "plaza",
+          "x": 400,
+          "y": 14,
+          "entryX": 400,
+          "entryY": 46
+        }
+      ]
+    },
+    "attic": {
+      "name": "시계탑 최상층",
+      "shortName": "최상층",
+      "art": "topfloor",
+      "description": "둥근 창을 등진 황동 톱니와 커다란 종이 보입니다.",
+      "illustration": "a clocktower attic with huge brass gears, timber beams and a bell",
+      "palette": [
+        "#77624c",
+        "#ae926c",
+        "#876341"
+      ],
+      "mini": [
+        128,
+        23
+      ],
+      "terrain": [
+        {
+          "x": 88,
+          "y": 72,
+          "w": 213,
+          "h": 133,
+          "kind": "gear"
+        },
+        {
+          "x": 514,
+          "y": 76,
+          "w": 207,
+          "h": 153,
+          "kind": "bell"
+        },
+        {
+          "x": 73,
+          "y": 343,
+          "w": 215,
+          "h": 125,
+          "kind": "crate"
+        },
+        {
+          "x": 528,
+          "y": 345,
+          "w": 203,
+          "h": 124,
+          "kind": "crate"
+        }
+      ],
+      "npcs": [],
+      "objects": [
+        {
+          "id": "bell",
+          "label": "황동 종",
+          "x": 492,
+          "y": 249,
+          "icon": "gear",
+          "approachX": 492,
+          "approachY": 249
+        },
+        {
+          "id": "shaft",
+          "label": "종추의 홈",
+          "x": 318,
+          "y": 243,
+          "icon": "spark",
+          "approachX": 318,
+          "approachY": 243
+        }
+      ],
+      "exits": [
+        {
+          "side": "s",
+          "to": "tower",
+          "x": 400,
+          "y": 486,
+          "entryX": 400,
+          "entryY": 454
+        }
+      ]
+    }
+  }
+}

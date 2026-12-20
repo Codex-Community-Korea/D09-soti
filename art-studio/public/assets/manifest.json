@@ -1,0 +1,44 @@
+{
+  "backgrounds": {
+    "plaza": "bg_plaza.svg",
+    "tower": "bg_clocktower.svg",
+    "estate": "bg_mansion.svg",
+    "harbor": "bg_harbor.svg",
+    "oldtown": "bg_antique.svg",
+    "attic": "bg_topfloor.svg"
+  },
+  "npcs": {
+    "eunseo": {
+      "neutral": "npcs/eunseo_neutral.svg",
+      "nervous": "npcs/eunseo_nervous.svg"
+    },
+    "doyun": {
+      "neutral": "npcs/doyun_neutral.svg",
+      "nervous": "npcs/doyun_nervous.svg"
+    },
+    "myeongju": {
+      "neutral": "npcs/myeongju_neutral.svg",
+      "nervous": "npcs/myeongju_nervous.svg"
+    },
+    "seojin": {
+      "neutral": "npcs/seojin_neutral.svg",
+      "nervous": "npcs/seojin_nervous.svg"
+    },
+    "yeongho": {
+      "neutral": "npcs/yeongho_neutral.svg",
+      "nervous": "npcs/yeongho_nervous.svg"
+    },
+    "nari": {
+      "neutral": "npcs/nari_neutral.svg",
+      "nervous": "npcs/nari_nervous.svg"
+    },
+    "hajin": {
+      "neutral": "npcs/hajin_neutral.svg",
+      "nervous": "npcs/hajin_nervous.svg"
+    },
+    "yura": {
+      "neutral": "npcs/yura_neutral.svg",
+      "nervous": "npcs/yura_nervous.svg"
+    }
+  }
+}

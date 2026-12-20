@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>서브텍스트 랩 · 수사 샌드박스</title>
+  <style>
+    :root { color-scheme: light; --paper:#f6eddb; --ink:#292821; --line:#cabc9f; --green:#244940; --muted:#5f5b4d; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#e7decc; color:var(--ink); font:1rem/1.55 system-ui,sans-serif; }
+    header { background:#18342e; color:#f6edd9; border-bottom:4px solid #ba9860; }
+    .wrap { width:min(1120px, 94%); margin:auto; }
+    header .wrap { padding:26px 0 20px; display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:10px 20px; }
+    h1,h2,h3 { line-height:1.23; margin:0 0 8px; }
+    h1,h2 { font-family:Georgia,serif; }
+    h1 { font-size:clamp(1.7rem,4vw,2.75rem); }
+    h2 { font-size:1.5rem; }
+    h3 { font-size:1.05rem; }
+    p { margin:5px 0 10px; }
+    header p { color:#e2d3b5; margin:0; }
+    a { color:inherit; text-underline-offset:3px; }
+    nav { display:flex; flex-wrap:wrap; gap:6px; padding:17px 0 10px; }
+    button, input, select { font:inherit; }
+    button, select, input:not([type=checkbox]):not([type=radio]) { border:1px solid #877b63; border-radius:5px; color:var(--ink); }
+    button { background:#f5ebd5; padding:6px 12px; cursor:pointer; }
+    button.primary, button[aria-pressed="true"] { background:var(--green); color:white; border-color:var(--green); }
+    button:disabled { opacity:.55; cursor:default; }
+    :focus-visible { outline:3px solid #4a7566; outline-offset:2px; }
+    input:not([type=checkbox]):not([type=radio]), select { width:100%; padding:6px 8px; background:#fff9eb; }
+    .summary { padding:22px 0 14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .summary p { color:#4d4d3f; margin:0; }
+    #progress { display:flex; gap:14px; align-items:center; white-space:nowrap; font-weight:bold; color:var(--green); }
+    .layout { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:14px; align-items:start; padding-bottom:30px; }
+    .panel { border:1px solid var(--line); border-radius:9px; background:var(--paper); padding:clamp(12px,2.3vw,22px); margin-bottom:14px; }
+    .stack, .input-pair { display:grid; gap:8px; }
+    .input-pair { grid-template-columns:1fr 1fr; }
+    label { display:block; }
+    .check { display:flex; align-items:baseline; gap:7px; }
+    small,.muted { color:var(--muted); }
+    #chat { padding:0; list-style:none; max-height:230px; overflow:auto; margin:10px 0; }
+    #chat li { padding:8px 10px; margin:6px 0; background:#fff8e8; border-left:3px solid #55786b; }
+    .record { padding:8px 0; border-top:1px solid var(--line); }
+    .record p { margin:2px 0; }
+    fieldset { border:1px solid var(--line); border-radius:6px; margin:8px 0; }
+    fieldset label { padding:3px 0; }
+    #puzzle-question { white-space:pre-line; }
+    #diagram { width:min(100%,340px); display:block; margin:auto; }
+    #diagram[hidden], [hidden] { display:none; }
+    #global-status { color:#6f2926; padding:0 0 4px; margin:0; }
+    #global-status:empty { display:none; }
+    @media (max-width:730px) { .layout,.input-pair { grid-template-columns:1fr; } }
+  </style>
+  <script type="module" src="/sandbox/app.js"></script>
+</head>
+<body>
+  <header><div class="wrap">
+    <div><h1>서브텍스트 랩</h1><p>사건 기록과 대화 샌드박스</p></div>
+    <a href="/legacy/">광장 프로토타입</a>
+  </div></header>
+  <main class="wrap">
+    <nav aria-label="샌드박스 모드">
+      <button id="story-mode" type="button" aria-pressed="true">사건 진행</button>
+      <button id="practice-mode" type="button" aria-pressed="false">퍼즐 검수</button>
+    </nav>
+    <p id="global-status" role="alert">수사 기록을 여는 중입니다.</p>
+    <section class="summary" aria-labelledby="episode-title">
+      <div><h2 id="episode-title">사건 일지</h2><p id="episode-summary"></p></div>
+      <output id="progress" aria-live="polite"></output>
+    </section>
+    <div class="layout">
+      <div>
+        <section id="interview-panel" class="panel" aria-labelledby="interview-title">
+          <h2 id="interview-title">탐문</h2>
+          <label>주민<select id="npc"></select></label>
+          <p class="muted" id="profile"></p>
+          <p id="statement" class="muted"></p>
+          <ul id="chat" aria-label="최근 대화" aria-live="polite"></ul>
+          <form id="interview" class="stack">
+            <label>자유 질문<input id="question" placeholder="그 시각 어디 있었나요?" maxlength="400"></label>
+            <div class="input-pair">
+              <label>제시할 증거<select id="clue"></select></label>
+              <label>대조할 증언<select id="witness"></select></label>
+            </div>
+            <label class="check"><input id="use-ai" type="checkbox">이 질문에 OpenAI 사용</label>
+            <small id="ai-status"></small>
+            <button class="primary" type="submit">질문하기</button>
+          </form>
+        </section>
+        <section id="verdict-panel" class="panel" aria-labelledby="verdict-title">
+          <h2 id="verdict-title">최종 추리</h2>
+          <p id="verdict-help"></p>
+          <form id="verdict" class="stack">
+            <label>지목할 인물<select id="suspect"></select></label>
+            <fieldset id="verdict-evidence"><legend>제출할 근거</legend></fieldset>
+            <button id="verdict-button" class="primary" type="submit">결론 제출</button>
+          </form>
+          <p id="resolution" role="status"></p>
+        </section>
+      </div>
+      <div>
+        <section class="panel" aria-labelledby="puzzles-title">
+          <h2 id="puzzles-title">퍼즐</h2>
+          <label>문제<select id="puzzle"></select></label>
+          <p class="muted" id="puzzle-meta"></p>
+          <p id="puzzle-question"></p>
+          <img id="diagram" alt="문제의 배치를 나타내는 도식" hidden>
+          <form id="answer">
+            <fieldset id="options"><legend>답 선택</legend></fieldset>
+            <button class="primary" id="submit-answer" type="submit">정답 확인</button>
+            <button id="hint" type="button">힌트 열기</button>
+          </form>
+          <ol id="hint-list"></ol>
+          <p id="puzzle-status" role="status"></p>
+          <p id="explanation"></p>
+        </section>
+        <section id="notebook-panel" class="panel" aria-labelledby="notebook-title">
+          <h2 id="notebook-title">탐정 수첩</h2>
+          <div id="leads"></div>
+          <div id="notebook"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

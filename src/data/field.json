@@ -1,0 +1,259 @@
+{
+  "points": {
+    "npc_marco": {
+      "x": 330,
+      "y": 210,
+      "room": "zone_antique"
+    },
+    "npc_ella": {
+      "x": 500,
+      "y": 324,
+      "room": "zone_antique"
+    },
+    "npc_beatrice": {
+      "x": 511,
+      "y": 350,
+      "room": "zone_mansion"
+    },
+    "npc_julian": {
+      "x": 279,
+      "y": 319,
+      "room": "zone_mansion"
+    },
+    "npc_henry": {
+      "x": 253,
+      "y": 248,
+      "room": "zone_clocktower"
+    },
+    "npc_sophia": {
+      "x": 485,
+      "y": 321,
+      "room": "zone_clocktower"
+    },
+    "npc_thomas": {
+      "x": 363,
+      "y": 267,
+      "room": "zone_harbor"
+    },
+    "npc_sebastian": {
+      "x": 322,
+      "y": 287,
+      "room": "upper_mansion"
+    },
+    "npc_leo": {
+      "x": 411,
+      "y": 308,
+      "room": "upper_antique"
+    }
+  },
+  "coins": [
+    {
+      "id": "coin_0",
+      "label": "분수대",
+      "x": 747,
+      "y": 496,
+      "room": "town"
+    },
+    {
+      "id": "coin_1",
+      "label": "광장 가로등",
+      "x": 616,
+      "y": 521,
+      "room": "town"
+    },
+    {
+      "id": "coin_2",
+      "label": "굴뚝",
+      "x": 302,
+      "y": 224,
+      "room": "town"
+    },
+    {
+      "id": "coin_3",
+      "label": "저택 창문",
+      "x": 1095,
+      "y": 367,
+      "room": "town"
+    },
+    {
+      "id": "coin_4",
+      "label": "시계 문자판",
+      "x": 752,
+      "y": 121,
+      "room": "town"
+    },
+    {
+      "id": "coin_5",
+      "label": "축음기",
+      "x": 592,
+      "y": 118,
+      "room": "zone_antique"
+    },
+    {
+      "id": "coin_6",
+      "label": "서재 책장",
+      "x": 244,
+      "y": 124,
+      "room": "zone_mansion"
+    },
+    {
+      "id": "coin_7",
+      "label": "추시계",
+      "x": 214,
+      "y": 137,
+      "room": "zone_clocktower"
+    },
+    {
+      "id": "coin_8",
+      "label": "등대",
+      "x": 515,
+      "y": 41,
+      "room": "zone_harbor"
+    },
+    {
+      "id": "coin_9",
+      "label": "샹들리에",
+      "x": 368,
+      "y": 68,
+      "room": "upper_mansion"
+    }
+  ],
+  "floors": {
+    "upper_mansion": {
+      "name": "붉은 벽돌 저택 · 2층 응접실",
+      "description": "가족 초상화와 보석함을 조사하자.",
+      "panel": "50% 0%",
+      "upper": true,
+      "roads": [
+        [
+          [145,245],
+          [570,245],
+          [592,470],
+          [546,521],
+          [180,521],
+          [127,460]
+        ]
+      ],
+      "objects": {
+        "obj_mansion_03": {
+          "x": 185,
+          "y": 267
+        },
+        "obj_mansion_04": {
+          "x": 532,
+          "y": 353
+        }
+      }
+    },
+    "upper_antique": {
+      "name": "오르골 골동품점 · 2층 수리 공방",
+      "description": "작업대의 회중시계와 특수 윤활유를 살펴보자.",
+      "panel": "50% 50%",
+      "upper": true,
+      "roads": [
+        [
+          [145,245],
+          [570,245],
+          [592,470],
+          [546,521],
+          [180,521],
+          [127,460]
+        ]
+      ],
+      "objects": {
+        "obj_antique_03": {
+          "x": 185,
+          "y": 267
+        },
+        "obj_antique_04": {
+          "x": 532,
+          "y": 353
+        }
+      }
+    },
+    "zone_topfloor": {
+      "name": "시계탑 최상층 · 종루",
+      "description": "거대 종을 조사해 증언의 모순을 밝히자.",
+      "panel": "50% 100%",
+      "upper": true,
+      "roads": [
+        [
+          [145,245],
+          [570,245],
+          [592,470],
+          [546,521],
+          [180,521],
+          [127,460]
+        ]
+      ],
+      "objects": {
+        "obj_bell_01": {
+          "x": 362,
+          "y": 267
+        },
+        "obj_bell_02": {
+          "x": 532,
+          "y": 353
+        }
+      }
+    }
+  },
+  "traces": [
+    {
+      "id": "obj_trace_01",
+      "zoneId": "zone_plaza",
+      "room": "town",
+      "x": 569,
+      "y": 492
+    },
+    {
+      "id": "obj_trace_02",
+      "zoneId": "zone_antique",
+      "room": "zone_antique",
+      "x": 336,
+      "y": 354
+    },
+    {
+      "id": "obj_trace_03",
+      "zoneId": "zone_mansion",
+      "room": "zone_mansion",
+      "x": 402,
+      "y": 345
+    },
+    {
+      "id": "obj_trace_04",
+      "zoneId": "zone_clocktower",
+      "room": "zone_clocktower",
+      "x": 385,
+      "y": 262
+    },
+    {
+      "id": "obj_trace_05",
+      "zoneId": "zone_harbor",
+      "room": "zone_harbor",
+      "x": 467,
+      "y": 295
+    },
+    {
+      "id": "obj_trace_06",
+      "zoneId": "zone_mansion",
+      "room": "upper_mansion",
+      "x": 402,
+      "y": 330
+    },
+    {
+      "id": "obj_trace_07",
+      "zoneId": "zone_antique",
+      "room": "upper_antique",
+      "x": 265,
+      "y": 342
+    },
+    {
+      "id": "obj_trace_08",
+      "zoneId": "zone_topfloor",
+      "room": "zone_topfloor",
+      "x": 375,
+      "y": 354
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>서브텍스트 랩: 말하지 않은 마을</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #192522; color: #f7edda; font: 1rem/1.5 system-ui, sans-serif; }
+    main { width: min(940px, 94vw); margin: clamp(16px, 5vh, 56px) auto; }
+    h1 { margin: 0 0 6px; font-size: clamp(1.6rem, 5vw, 3rem); line-height: 1.15; }
+    header p { margin: 0 0 18px; color: #cbd8c5; }
+    .scene { position: relative; overflow: hidden; border: 1px solid #748675; border-radius: 14px; }
+    canvas { display: block; width: 100%; height: auto; }
+    .dialogue { position: absolute; inset: auto 12px 12px; max-height: calc(100% - 24px); overflow: auto; padding: 12px 16px; border: 1px solid #d8b774; border-radius: 8px; background: #202823; }
+    .dialogue p { margin: 4px 0; }
+    .speaker { color: #f4d18b; }
+    .note, footer { color: #cbd8c5; }
+    footer { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 24px; padding: 10px 0; }
+    kbd { padding: 1px 5px; border: 1px solid #748675; border-radius: 4px; color: #f7edda; }
+    button { font: inherit; cursor: pointer; }
+    button:focus-visible { outline: 2px solid #206561; outline-offset: 3px; box-shadow: 0 0 0 3px #fff6db; }
+    button:disabled { cursor: default; opacity: .5; }
+    .action { border: 1px solid #866a44; border-radius: 5px; padding: 6px 12px; background: #f4e4bc; color: #3e2b22; }
+    .action.primary { background: #573b2e; color: #fff3d9; }
+    .dialogue .action { margin-top: 8px; }
+    footer .action { margin-left: auto; }
+    dialog { width: min(610px, calc(100% - 20px)); max-height: calc(100% - 20px); overflow: auto; padding: clamp(14px, 3vw, 24px); border: 1px solid #a08455; border-radius: 10px; background: #f7ebcc; color: #3c2b20; box-shadow: 0 14px 50px #15120e80; }
+    dialog::backdrop { background: #101914bd; }
+    dialog h2 { margin: 0; font: bold clamp(1.3rem, 5vw, 1.9rem)/1.2 Georgia, serif; }
+    dialog p { margin: 8px 0; }
+    .panel-heading, .panel-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+    .panel-actions { justify-content: flex-end; }
+    .clues { border-left: 3px solid #a98b55; padding: 0 0 0 12px; margin: 12px 0; }
+    .map { position: relative; isolation: isolate; height: clamp(230px, 40vh, 305px); border: 1px solid #a18c60; border-radius: 5px; overflow: hidden; background: radial-gradient(ellipse at 25% 25%, #f6e9bd, #dfc994); }
+    .map svg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+    .road { stroke: #846a48; stroke-width: 3px; stroke-dasharray: 4 4; opacity: .72; }
+    .ink-route { fill: none; stroke: #23635e; stroke-width: 4px; stroke-linecap: round; stroke-linejoin: round; }
+    .road, .ink-route { vector-effect: non-scaling-stroke; }
+    .landmark { position: absolute; transform: translate(-50%, -50%); display: grid; justify-items: center; gap: 2px; min-width: 64px; padding: 4px 7px; border: 1px solid #876e48; border-radius: 6px; background: #fcf0cd; color: #35291e; white-space: nowrap; font-size: .82rem; font-weight: 700; }
+    .landmark .mark { font: bold 1.1rem/1 Georgia, serif; }
+    .landmark[aria-pressed="true"] { background: #d9e2bd; border-color: #28635c; }
+    .landmark[data-next="true"] { border: 2px solid #5f5339; }
+    #route-line { min-height: 1.5em; font-size: .9rem; }
+    #puzzle-feedback { min-height: 1.5em; font-weight: 700; }
+    .evidence { border-top: 1px solid #a08455; margin-top: 16px; padding-top: 10px; }
+    .evidence h3 { margin: 0; }
+  </style>
+  <script type="module" src="./game.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>서브텍스트 랩: 말하지 않은 마을</h1>
+      <p>마을 광장의 우물 곁에 서 있는 주민에게 다가가 보세요.</p>
+    </header>
+    <div class="scene">
+      <canvas id="village" width="800" height="450" aria-label="마을 광장. 주민 은서가 우물 왼쪽에 서 있습니다."></canvas>
+      <div id="dialogue" class="dialogue" aria-live="polite" hidden>
+        <strong class="speaker">은서</strong>
+        <p>“오늘은 종이 울리지 않아서 조용하네요. 전 오히려 좋아요.”</p>
+        <p class="note">은서는 웃으며, 접힌 종이의 가장자리를 엄지로 문지른다.</p>
+        <button id="ask-paper" class="action" type="button">접힌 종이에 대해 묻기</button>
+      </div>
+    </div>
+    <footer>
+      <span><kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> / <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 이동</span>
+      <span><kbd>E</kbd> 대화 시작 / 닫기</span>
+      <button id="open-notebook" class="action" type="button">수첩 <span id="evidence-count">0</span>건</button>
+    </footer>
+  </main>
+  <dialog id="route-puzzle" aria-labelledby="puzzle-title">
+    <div class="panel-heading">
+      <h2 id="puzzle-title">은서가 지나간 길</h2>
+      <form method="dialog"><button class="action" type="submit">닫기</button></form>
+    </div>
+    <blockquote class="clues">“이건 연기표를 싸던 종이예요. 우물에서 출발해서 바위 대신 소나무 쪽으로 갔어요. 그다음엔 다리를 건너고, 해가 지면 불을 켜는 곳에서 봉투를 내려놓았죠.”</blockquote>
+    <p id="map-help">우물에서 시작합니다. 이어진 표식 세 곳을 순서대로 선택하세요. 키보드는 Tab으로 이동하고 Enter로 선택할 수 있습니다.</p>
+    <div id="route-map" class="map" role="group" aria-label="마을 약도" aria-describedby="map-help">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+    </div>
+    <p id="route-line" aria-live="polite"></p>
+    <p id="puzzle-feedback" role="status"></p>
+    <div class="panel-actions">
+      <button id="undo-route" class="action" type="button">되돌리기</button>
+      <button id="confirm-route" class="action primary" type="button">확인</button>
+      <button id="reward-notebook" class="action primary" type="button" hidden>수첩에서 증거 보기</button>
+    </div>
+  </dialog>
+  <dialog id="notebook" aria-labelledby="notebook-title">
+    <div class="panel-heading">
+      <h2 id="notebook-title">탐정 수첩</h2>
+      <form method="dialog"><button class="action" type="submit">닫기</button></form>
+    </div>
+    <p id="empty-notebook">아직 기록한 증거가 없습니다.</p>
+    <article id="delay-slip" class="evidence" hidden>
+      <h3>점검 연기표</h3>
+      <p>시계탑 종 고정핀 점검일을 오늘에서 내일로 변경합니다.</p>
+      <p><strong>서명</strong> 도윤</p>
+      <p>은서가 봉투를 내려놓은 등불 기둥에서 확보했다.</p>
+    </article>
+  </dialog>
+</body>
+</html>

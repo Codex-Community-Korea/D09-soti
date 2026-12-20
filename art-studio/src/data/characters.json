@@ -1,0 +1,74 @@
+{
+  "eunseo": {
+    "name": "은서",
+    "role": "광장 전달원",
+    "prompt": "messenger with a burgundy beret and mustard satchel",
+    "coat": "#913f32",
+    "accent": "#b86e38",
+    "hair": "#3b292a",
+    "skin": "#e5ad83"
+  },
+  "doyun": {
+    "name": "도윤",
+    "role": "시계탑 관리인",
+    "prompt": "clock keeper with a flat cap, teal overalls and brass tools",
+    "coat": "#3e666b",
+    "accent": "#a5804a",
+    "hair": "#675043",
+    "skin": "#bd875f"
+  },
+  "myeongju": {
+    "name": "명주",
+    "role": "저택 기록관",
+    "prompt": "archivist with oval glasses, burgundy cape, and pinned hair",
+    "coat": "#773d47",
+    "accent": "#c09468",
+    "hair": "#3d2931",
+    "skin": "#edbc93"
+  },
+  "seojin": {
+    "name": "서진",
+    "role": "저택 집사",
+    "prompt": "butler with a neat silver side part and an ink blue tailcoat",
+    "coat": "#354d62",
+    "accent": "#a27273",
+    "hair": "#8d8174",
+    "skin": "#e3b393"
+  },
+  "yeongho": {
+    "name": "영호",
+    "role": "항구 창고지기",
+    "prompt": "stocky warehouse keeper with a tawny wool cap and rolled sleeves",
+    "coat": "#7d623a",
+    "accent": "#395450",
+    "hair": "#50382e",
+    "skin": "#b67855"
+  },
+  "nari": {
+    "name": "나리",
+    "role": "여객선 표지기",
+    "prompt": "ferrymaster in a sailor cap with a cobalt scarf",
+    "coat": "#426479",
+    "accent": "#e8c78d",
+    "hair": "#312b35",
+    "skin": "#d69977"
+  },
+  "hajin": {
+    "name": "하진",
+    "role": "찻집 주인",
+    "prompt": "tea shop owner with an olive apron, knotted scarf and hair bun",
+    "coat": "#68734a",
+    "accent": "#b5643b",
+    "hair": "#3d2c28",
+    "skin": "#e7aa7a"
+  },
+  "yura": {
+    "name": "유라",
+    "role": "고서점 주인",
+    "prompt": "bookseller with round spectacles, dark braid and a plum coat",
+    "coat": "#684e64",
+    "accent": "#d3a454",
+    "hair": "#302b35",
+    "skin": "#c98e63"
+  }
+}

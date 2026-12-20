@@ -1,0 +1,113 @@
+.track-game {
+  --glass:linear-gradient(120deg,#263440d9,#0a101bee 60%,#171a23de);
+  --rim:#b49b70bd;
+  --cream:#eee2cc;
+  --brass:#c8ad82;
+}
+.track-game :is(.field-location,.field-tools button,.village-toolbar,.field-wallet,.dialogue-dialog,.title-screen button,.opening-scene button) {
+  background:var(--glass);
+  color:var(--cream);
+  backdrop-filter:blur(12px);
+  border:1px solid var(--rim);
+  border-radius:18px 6px;
+  box-shadow:0 8px 25px #05091666,inset 0 0 0 3px #0d14196e,inset 0 0 0 4px #cbad7838;
+  outline:none;
+}
+.track-game .field-tools button { border-radius:50%; }
+.track-game :is(.title-screen button,.field-tools button,.dialogue-dialog button,.village-toolbar button):is(:hover,:focus-visible) {
+  border-color:#ffe3ae; box-shadow:0 0 16px #ffc16a55,inset 0 0 20px #9a724849;
+}
+.track-game .title-screen button { border-radius:40px; padding:.72em 2.3em; }
+.title-screen button::before { left:1.15em; }
+.title-screen::before,.track-game .village-landscape,.distant-roofs {
+  filter:brightness(.81) saturate(.82) contrast(1.06);
+}
+.title-screen::after {
+  background:radial-gradient(ellipse at 50% 22%,transparent 10%,#04102280 80%),
+    linear-gradient(#0e223842,#0d1a3030 32%,#06101ee6 78%,#080e18e8);
+}
+.story-logo h1 { color:#f0e4cc; text-shadow:0 2px #896747,0 5px 12px #030811; }
+.track-game .dialogue-dialog { border-radius:32px 9px; padding:clamp(17px,2.5vh,32px); }
+.track-game .dialogue-dialog :is(.dialog-heading,.field-label,.icon-button,.text-button),.field-location strong { color:#e6cca2; }
+.dialogue-dialog .dialogue-paper { background:#060d184d; border-radius:16px 6px; line-height:1.72; }
+.dialogue-dialog::backdrop { background:linear-gradient(transparent 25%,#050c1b87); }
+.track-game :is(.dialogue-dialog,.village-toolbar) button:not(:disabled) {
+  background:#182430bd; color:#f0dfc3; border:1px solid var(--rim); border-radius:12px 5px;
+}
+.track-game .village-scene::after {
+  background:radial-gradient(ellipse at center, transparent 37%,#06112561 100%);
+  box-shadow:inset 0 0 9vw #030a1891;
+}
+.camera-lens { position:absolute; inset:0; transform-origin:0 0; transition:transform .72s cubic-bezier(.19,.75,.24,1); }
+.village-world::before {
+  content:''; position:absolute; inset:0 var(--east) 0 var(--west); z-index:1; pointer-events:none;
+  background:linear-gradient(#06193257,#0b19352e 42%,#020c214d);
+}
+[data-room] .village-world::before { inset:0; opacity:.48; }
+.village-landscape,.distant-roofs { transition:filter .65s; }
+.track-game [data-focus=true] :is(.village-landscape,.distant-roofs) { filter:brightness(.67) saturate(.83) blur(2.2px); }
+.village-actor-pin,.village-entity--person { filter:drop-shadow(4px 6px 3px #06091a8a); }
+.track-game .entity-name,.track-game .scene-marker { background:#101825de; color:#f4ddbc; border-color:var(--rim); border-radius:9px 4px; }
+.track-game .scene-marker { border-radius:50%; }
+.distant-roofs,.lanterns,.near-air,.tower-rift,.time-wave { position:absolute; pointer-events:none; }
+.distant-roofs {
+  inset:0; background:url('/assets/village/clocktown.png') center/100% 100%;
+  mask-image:linear-gradient(black 0 12%,transparent 19%),linear-gradient(90deg,transparent,black 5% 95%,transparent);
+  mask-composite:intersect;
+  transform:translate(calc(var(--shift) + var(--mx,0)*8px),calc(var(--rise) + var(--my,0)*5px));
+  transition:transform .55s ease-out,filter .65s;
+}
+.tower-dial { position:absolute; left:717px; top:78px; width:66px; height:66px; border-radius:50%; background:radial-gradient(#483425 0 5%,#ffdfa0 7%,#e5c28a 48%,#9c794d 53%,transparent 55%),repeating-conic-gradient(#4c2e1e 0 3deg,#d2a86c 3deg 30deg); box-shadow:0 0 22px #ffb34599; }
+.tower-dial i,.tower-dial i::after { position:absolute; left:31px; bottom:32px; width:3px; height:28px; background:#34211b; transform-origin:bottom; animation:tremor 4s infinite; }
+.tower-dial i::after { content:''; left:0; bottom:0; height:24px; transform:rotate(-30deg); animation:none; }
+@keyframes tremor { 0%,76%,84%,100% {transform:none} 77%,81% {transform:rotate(4deg)} 79%,83% {transform:rotate(-2deg)} }
+.lanterns { inset:0; z-index:2; mix-blend-mode:screen; }
+.lanterns span { position:absolute; width:135px; height:135px; transform:translate(-50%,-50%); background:radial-gradient(#fff4c8 1%,#ffbd548f 6%,#ff912d40 24%,transparent 68%); animation:ember 4s infinite alternate; }
+.lanterns b { position:absolute; left:10%; top:50%; width:80%; height:68%; background:linear-gradient(#ffe8ac63,#ffae4c12); mask-image:linear-gradient(transparent,#000 35%,transparent); clip-path:polygon(47% 0,53% 0,100% 100%,0 100%); }
+.lanterns b::after { content:''; position:absolute; inset:64% 0 0; background:radial-gradient(ellipse,#ffbd615c,transparent 70%); }
+.lanterns i,.near-air i { position:absolute; width:3px; height:3px; left:50%; top:50%; background:#ffdc8d; box-shadow:0 0 6px #ffab38; animation:motes 5s linear infinite; animation-delay:inherit; }
+.lanterns i+i { animation-duration:3.7s; animation-direction:reverse; }
+@keyframes motes { from {transform:rotate(0) translate(20px,13px)} to {transform:rotate(360deg) translate(20px,13px)} }
+@keyframes ember { 0%,36%,42% {opacity:.68} 38%,64%,100% {opacity:1} }
+.near-air { inset:0; z-index:2; overflow:hidden; }
+.near-air::before,.near-air::after { content:''; position:absolute; inset:-15% -35%;
+  background:radial-gradient(ellipse 36% 11% at 33% 32%,#afc8dd45,transparent),radial-gradient(ellipse 42% 14% at 65% 77%,#8baac932,transparent);
+  translate:var(--pan) var(--lift); animation:mist 23s ease-in-out infinite alternate; }
+.near-air::after { animation:mist 34s infinite alternate-reverse; opacity:.7; }
+@keyframes mist { from { transform:translate(-13%,1%) skewY(-4deg) } to {transform:translate(13%,-3%) skewY(3deg)} }
+.near-air i { top:-20px; background:#b67f46; width:9px; height:5px; border-radius:90% 0; box-shadow:1px 4px 4px #08111c80; translate:calc(var(--pan) - var(--mx,0)*36px) calc(var(--lift) - var(--my,0)*26px); transition:translate .9s; animation:fall linear infinite; }
+@keyframes fall { 0% {transform:translate(-15vw,0) rotate(0)} 52% {transform:translate(8vw,60vh) rotate(490deg) scaleY(.3)} 100% {transform:translate(15vw,116vh) rotate(870deg)} }
+.eaves { position:absolute; width:clamp(125px,17vw,350px); left:-4%; top:-1%; fill:#040e19; opacity:.76; filter:blur(1.6px); translate:calc(var(--mx,0)*-32px) calc(var(--my,0)*-16px); transition:translate .75s; transform-origin:top left; animation:sway 8s ease-in-out infinite alternate; }
+.eaves[data-flip=true] { left:auto; right:-4%; scale:-1 1; transform-origin:center; animation-delay:-4s; }
+@keyframes sway { from {rotate:-2deg} to {rotate:3deg} }
+.tower-rift { left:470px; top:0; z-index:1001; }
+[data-rift=true] :is(.village-entity,.near-air,.village-actor-pin,.field-owl),.village-map:has([data-rift=true]) .village-toolbar { opacity:0; }
+.time-wave { inset:0; z-index:3; background:radial-gradient(ellipse at 50% 38%,transparent 22%,#79091e69); }
+.time-wave::before { content:''; position:absolute; left:50%; top:38%; width:110vmax; aspect-ratio:1; border-radius:50%; box-shadow:7px 0 18px #de3131,-8px 0 20px #8de3fe,inset 0 0 60px #edfaff99; animation:ripple 1.1s ease-out both; }
+@keyframes ripple { from {transform:translate(-50%,-50%) scale(.01)} to {transform:translate(-50%,-50%) scale(1.3);opacity:0} }
+@media (prefers-reduced-motion:reduce) {
+  .camera-lens,.village-landscape,.distant-roofs {transition:none}
+  .distant-roofs {transform:none}
+  .near-air,.time-wave::before { display:none }
+  .lanterns span,.lanterns i,.tower-dial i { animation:none; }
+}
+
+.title-clock {
+  position:absolute; top:0; left:50%; width:max(100vw,150dvh); aspect-ratio:1.5;
+  translate:-50% 0; z-index:-1; pointer-events:none;
+}
+.title-clock .tower-dial {
+  left:47.8%; top:7.8%; width:4.4%; height:6.6%; filter:brightness(.81);
+  box-shadow:0 0 3vw #ffa24c66;
+}
+.title-clock .tower-dial i {left:48%;bottom:49%;width:4%;height:42%}
+.title-clock .tower-dial i::after {width:100%;height:78%}
+.lanterns span:nth-child(9) {opacity:.44; animation:none}
+
+.track-game .title-screen {overflow:clip}
+.village-actor-pin { translate:var(--stage) 0; transition:translate .55s ease; }
+.village-entity,.field-owl,.village-toolbar,.field-location,.field-tools,.field-wallet { transition:opacity .4s; }
+[data-focus=true] :is(.village-entity:not([data-speaker=true]),.field-owl,.entity-name,.npc-hint,.coin-spot),
+.track-game:has(.dialogue-dialog) :is(.field-location,.field-tools,.field-wallet,.village-toolbar) { opacity:0; pointer-events:none }
+.village-entity[data-speaker=true] img { height:75px; }
+@media (prefers-reduced-motion:reduce) { .village-actor-pin {transition:none} }

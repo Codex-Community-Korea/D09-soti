@@ -1,0 +1,65 @@
+.field-owl {
+  position:absolute; width:40px; height:40px; pointer-events:none; transform:translate(-50%,-80%);
+  filter:drop-shadow(1px 3px 2px #261713a0);
+}
+/* 3 × 3 atlas: idle / left step / right step, then front / profile / back.
+   Correct the transparent margins so the cap stays centered over the feet. */
+.owl-pose {
+  display:block; width:100%; height:100%;
+  background:url('/assets/village/owl-walk.png') no-repeat 0 0 / 300% 300%;
+  translate:var(--center,-2px) var(--ground,0px);
+}
+.field-owl[data-facing=up] .owl-pose { background-position-y:100%; }
+.field-owl:is([data-facing=left],[data-facing=right]) .owl-pose { background-position-y:50%; --ground:1px; }
+.field-owl[data-facing=left] { transform:translate(-50%,-80%) scaleX(-1); }
+.field-owl[data-step="1"] .owl-pose { background-position-x:50%; --center:0px; }
+.field-owl[data-step="2"] .owl-pose { background-position-x:100%; --center:0px; }
+.field-owl[data-searching=true] { filter:drop-shadow(0 0 10px #ffe170); }
+.field-owl[data-searching=true][data-facing] .owl-pose {
+  background:url('/assets/village/owl.png') center bottom / auto 36px no-repeat;
+  translate:none;
+}
+.village-entity[data-trace=true] .scene-marker { background:#8b382c; box-shadow:0 0 15px #fff1ad; }
+.village-world .coin-spot {
+  position:absolute; transform:translate(-50%,-50%); padding:0; width:48px; height:48px;
+  border:0; background:transparent; color:transparent; z-index:2;
+}
+.village-world .coin-spot:is(:hover,:focus-visible,[data-lit=true]) { color:#fff5aa; text-shadow:0 0 6px #ffac26,0 0 12px #392507; font-size:1.5rem; }
+.coin-count { display:inline-grid; place-items:center; border-radius:50%; background:#d4af37; color:#1e1915; width:22px; height:22px; animation:coin-in .7s ease-out; }
+@keyframes coin-in { from {transform:translateY(28px) rotateY(0deg)} to {transform:translateY(0) rotateY(720deg)} }
+.weather { position:absolute; inset:0; overflow:hidden; pointer-events:none; }
+.weather[data-weather=fog] {
+  background:radial-gradient(circle at 42% 42%,#ffcf78b0,transparent 6%),radial-gradient(circle at 58% 42%,#ffdc8bd9,transparent 7%),
+  radial-gradient(ellipse at 79% 36%,#ffb3406e,transparent 10%),radial-gradient(ellipse at 22% 42%,#ffc86866,transparent 11%),#23355242;
+}
+.weather i { position:absolute; width:43%; height:25%; background:radial-gradient(ellipse,#dae0e48a,transparent 70%); animation:drift 16s infinite alternate ease-in-out; }
+@keyframes drift { to {transform:translate(50%,18%)} }
+.weather[data-weather=night] {background:radial-gradient(ellipse at 56% 3%,#cf323964,transparent 56%),linear-gradient(#141532a8,#22142a73 55%,#081c3b99);}
+.track-dialog { border:3px double #d4af37; box-shadow:inset 0 0 0 5px #1e1915,0 12px 42px #120e0ace; }
+.track-dialog .dialog-heading { border-bottom:1px solid #b28d42; padding-bottom:.6rem; }
+.track-dialog .primary,.accusation button[aria-pressed=true],.mechanism button {
+  background:#1e1915; color:#ffdf88; border-color:#d4af37;
+}
+.dialogue-dialog { margin:auto auto 3vh; width:min(96vw,830px); }
+.dialogue-dialog .dialogue-stage { grid-template-columns:clamp(56px,14vw,130px) minmax(0,1fr) clamp(56px,14vw,130px); }
+.dialogue-dialog .portrait { position:relative; }
+.expression-bust { position:relative; overflow:hidden; aspect-ratio:1; border-radius:5px; }
+.portrait .expression-bust img { position:absolute; width:600%; height:600%; max-width:none; object-fit:fill; }
+.portrait[data-mood=nervous]::after,.portrait[data-mood=happy]::after {
+  position:absolute; right:1%; top:5%; font-size:1.45rem; color:#fff1b7; text-shadow:1px 1px 2px #311;
+}
+.portrait[data-mood=nervous]::after { content:'💧'; }
+.portrait[data-mood=happy]::after { content:'✧'; }
+.portrait[data-mood=happy] img { filter:brightness(1.13) saturate(1.2); }
+.mechanism {display:flex;justify-content:center;align-items:center;gap:8px;font-size:1.4rem;}
+.mechanism div {display:grid;text-align:center;gap:4px;}
+.mechanism button {padding:.3rem .65rem;}
+.mechanism b {display:block;font-size:2rem;}
+.accusation {border:0;margin:.8rem 0 0;padding:0;}
+.accusation button {margin:3px;}
+.accusation .statement {display:block;width:98%;text-align:left;}
+.accusation h3,.accusation p {margin:.7rem 0;font-size:1rem;}
+.evidence-sketches { display:grid;grid-template-columns:repeat(2,minmax(0,1fr)); gap:5px; }
+.evidence-sketches figure {padding:5px;border:1px solid #bc9962;text-align:center;font-size:.72rem;background:#fff5dd; margin-bottom:6px;}
+.evidence-sketches svg {width:32px;fill:none;stroke:#6c4425;stroke-width:1.8;stroke-linejoin:round;}
+.village-toolbar {flex-wrap:wrap;}

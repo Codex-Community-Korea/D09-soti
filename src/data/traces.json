@@ -1,0 +1,86 @@
+[
+  {
+    "id": "obj_school_01", "zoneId": "zone_antique", "label": "칠판의 낭독 규칙",
+    "comment": "종이 울리면 어른이 한 이름을 읽는다. 그 이름을 맡은 아이는 ‘네’ 하고 대답한다. 맨 아래에는 작은 글씨로 ‘본인이 돌아오면 자리를 비켜 줄 것’."
+  },
+  {
+    "id": "obj_school_02", "zoneId": "zone_antique", "label": "받아쓰기 공책",
+    "comment": "‘마리.’ 이름 밑에 ‘네’를 열네 번 썼다 지웠다. 열다섯 번째 줄에는 질문이 있다. ‘선생님, 종이에 이름이 없으면 언제 대답해요?’ 부두 인쇄소 도장이 찍혀 있다."
+  },
+  {
+    "id": "obj_press_01", "zoneId": "zone_harbor", "label": "활자 견본",
+    "comment": "이름 두 글자와 꼭 같은 너비의 납 조각. 글자 면이 매끈하다. 설명서에는 ‘빈칸을 채울 때. 잉크가 묻지 않음’이라고 쓰였다."
+  },
+  {
+    "id": "obj_press_02", "zoneId": "zone_harbor", "label": "어젯밤의 교정지",
+    "comment": "열다섯 번째 줄에는 양쪽의 장식점만 찍혀 있다. 종이를 비스듬히 들자 빈칸에 눌린 두 글자가 보인다. ‘마리.’ 여백에 언덕 분교의 검인.",
+    "compareWith": "obj_school_02",
+    "comparison": "분교 아이는 이 이름을 맡았다. 읽는 사람의 종이에만 그 이름이 없다."
+  },
+  {
+    "id": "obj_store_01", "zoneId": "zone_harbor", "label": "한 짝짜리 장갑",
+    "comment": "작은 왼손 장갑. 매년 같은 날 실밥을 기운 흔적이 있다. 보관표의 ‘찾으러 온 사람’ 칸에는 아무도 서명하지 않았다."
+  },
+  {
+    "id": "obj_store_02", "zoneId": "zone_harbor", "label": "보관 연장표",
+    "comment": "장갑 27호. 해마다 보관료 대신 우표 한 장을 붙였다. 소인에는 ‘동쪽 우편국’. 올해 우표만 아직 풀도 바르지 않았다."
+  },
+  {
+    "id": "obj_post_01", "zoneId": "zone_mansion", "label": "반송 사유 도장",
+    "comment": "‘수취인 사망’ 도장은 손잡이까지 새것이다. ‘잠시 집을 비움’ 도장은 나무가 닳아 손가락 두 개가 꼭 들어간다."
+  },
+  {
+    "id": "obj_post_02", "zoneId": "zone_mansion", "label": "27호 봉투",
+    "comment": "부두 보관소 27호 앞으로 보낸 편지. ‘오른손은 제가 가지고 있습니다. 아이가 오면 양손을 다 끼워 보내 주세요. 날이 차요.’ 봉투에는 올해 쓸 우표 자리가 비었다.",
+    "compareWith": "obj_store_02",
+    "comparison": "우표 한 장으로 십오 년을 미뤄 온 일은 물건을 버리는 일이었다. 나는 장갑의 주인이 몇 살일지 처음으로 세어 보았다."
+  },
+  {
+    "id": "obj_trace_01",
+    "zoneId": "zone_plaza",
+    "label": "젖은 돌 틈",
+    "comment": "바늘 자국이 11시를 가리킨다. 시계탑 안의 레버를 확인해 보자."
+  },
+  {
+    "id": "obj_trace_02",
+    "zoneId": "zone_antique",
+    "label": "진열장 밑 쪽지",
+    "comment": "레버용 기름은 위층 공방에서 별도로 보관한다."
+  },
+  {
+    "id": "obj_trace_03",
+    "zoneId": "zone_mansion",
+    "label": "카펫 아래 먹지",
+    "comment": "먹지를 빛에 비추니 맨 끝 한 줄만 깨끗하다. 클레어가 가진 낭독본에도 빈 줄이 있을까?"
+  },
+  {
+    "id": "obj_trace_04",
+    "zoneId": "zone_clocktower",
+    "label": "기름 묻은 발자국",
+    "comment": "발자국이 레버 쪽에서 계단으로 이어진다."
+  },
+  {
+    "id": "obj_trace_05",
+    "zoneId": "zone_harbor",
+    "label": "희미한 분필 자국",
+    "comment": "야간 입항 시간 옆에 보충 조사표 번호가 남아 있다. 부두 출입판 아래쪽을 읽어 보자."
+  },
+  {
+    "id": "obj_trace_06",
+    "zoneId": "zone_mansion",
+    "label": "인장 탁본",
+    "comment": "가문의 문양은 백합이다. 작업 도장과 구분할 수 있다."
+  },
+  {
+    "id": "obj_trace_07",
+    "zoneId": "zone_antique",
+    "label": "기름 얼룩",
+    "comment": "천에 남은 기름은 레버용 윤활유처럼 짙다."
+  },
+  {
+    "id": "obj_trace_08",
+    "zoneId": "zone_topfloor",
+    "label": "종 밑의 종잇조각",
+    "comment": "봉인 기록의 가장자리와 찢긴 모양이 맞는다."
+  }
+]

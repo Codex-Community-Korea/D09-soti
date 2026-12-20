@@ -1,0 +1,548 @@
+{
+  "eunseo": {
+    "name": "은서",
+    "role": "광장 전달원",
+    "hidden_subtext": "도윤이 직접 설명하길 바라서 점검 연기 이야기를 피한다.",
+    "gesture": "웃지만 접은 종이 가장자리를 자꾸 문지른다.",
+    "surface_dialogue": {
+      "evening": [
+        "오늘은 조용해서 나쁘지 않네요.",
+        "등불을 켤 시간이면 보통 종이 먼저 울려요."
+      ],
+      "morning": [
+        "광장엔 먼저 나와서 심부름 봉투를 받곤 해요.",
+        "우물 물이 아침에는 더 맑아요."
+      ],
+      "progress": [
+        "기록을 모으고 계시군요. 제가 직접 본 일만 이야기할게요.",
+        "말보다 그날 남은 흔적을 먼저 살펴보세요."
+      ]
+    },
+    "confrontation": {
+      "clue": "delay-slip",
+      "line": "연기 사실은 들었어요. 도윤 씨가 먼저 이야기할 줄 알았어요.",
+      "puzzle": null
+    },
+    "relations": [
+      "doyun"
+    ],
+    "id": "eunseo",
+    "age": 25,
+    "occupation": "광장 전달원",
+    "zoneId": "plaza",
+    "personality": "눈치를 빨리 살피고, 누군가 발언할 기회를 지켜 준다.",
+    "speechStyle": "또박또박 말하다가 난처한 이름 직전에는 한 박자 쉰다.",
+    "publicAlibi": "17시 50분 우물에서 봉투를 받고 등불 기둥에 두었다.",
+    "hiddenSubtext": "둘째 날에는 지수의 부탁으로 원본 장부 표지를 전달했지만 내용은 본 적 없다.",
+    "trustLevel": 66,
+    "suspicionThreshold": 38,
+    "relationships": [
+      {
+        "targetNpcId": "doyun",
+        "opinion": "빚진 사람을 대신 변호할 때가 있다.",
+        "rumor": "도윤이 봉투를 받을 때 손을 떨었다."
+      }
+    ],
+    "smallTalk": [
+      "오늘은 조용해서 나쁘지 않네요.",
+      "등불을 켤 시간이면 보통 종이 먼저 울려요."
+    ],
+    "interrogationTriggers": []
+  },
+  "doyun": {
+    "name": "도윤",
+    "role": "시계탑 관리인",
+    "hidden_subtext": "점검을 미뤘다는 사실이 들킬까 봐, 낙하 사고를 막고도 정지 경위를 숨긴다.",
+    "gesture": "장갑을 벗을 때마다 손바닥의 금속 가루를 턴다.",
+    "surface_dialogue": {
+      "evening": [
+        "그날은 정기 정지였습니다.",
+        "걸쇠는 제 손으로 점검합니다. 걱정 마십시오."
+      ],
+      "morning": [
+        "아침 첫 점검은 나 혼자 합니다.",
+        "손을 덜 베려면 공구부터 닦아야 하지요."
+      ],
+      "progress": [
+        "기록을 모으고 계시군요. 제가 직접 본 일만 이야기할게요.",
+        "말보다 그날 남은 흔적을 먼저 살펴보세요."
+      ]
+    },
+    "confrontation": {
+      "clue": "delay-slip",
+      "line": "정기 정지라고 한 말은 거두겠습니다. 연기 결재를 한 사람이 저입니다. 레버가 내려간 자리를 직접 확인해 보세요.",
+      "puzzle": "lever"
+    },
+    "relations": [
+      "eunseo",
+      "hajin"
+    ],
+    "id": "doyun",
+    "age": 46,
+    "occupation": "시계탑 관리인",
+    "zoneId": "tower",
+    "personality": "정확하지만 실수를 인정하기까지 시간이 걸린다.",
+    "speechStyle": "시각을 반드시 분 단위로 말하고 말끝을 짧게 맺는다.",
+    "publicAlibi": "첫째 날 17시 50분 공방을 나갔고 18시 10분에 돌아왔다.",
+    "hiddenSubtext": "17시 55분 공방에 있었다. 18시에 낙하를 막으려 레버를 내렸지만 전날 점검을 미룬 책임을 숨긴다.",
+    "trustLevel": 51,
+    "suspicionThreshold": 46,
+    "relationships": [
+      {
+        "targetNpcId": "hajin",
+        "opinion": "시간 기록은 믿지만 말이 퍼지는 건 두렵다.",
+        "rumor": "하진은 잔보다 영수증을 먼저 챙긴다."
+      }
+    ],
+    "smallTalk": [
+      "그날은 정기 정지였습니다.",
+      "걸쇠는 제 손으로 점검합니다. 걱정 마십시오."
+    ],
+    "interrogationTriggers": [
+      {
+        "id": "e1-pin",
+        "episodeId": "bell",
+        "clueId": "delay-slip",
+        "witnessId": "hajin",
+        "puzzleId": "m02",
+        "reaction": "그 시간 공방에 있었습니다. 안전 점검표를 연기한 것도 접니다. 이 부품을 보세요.",
+        "trustDelta": -8
+      },
+      {
+        "id": "e1-lever",
+        "episodeId": "bell",
+        "clueId": "harbor-log",
+        "puzzleId": "m06",
+        "reaction": "바깥 소동과는 무관했습니다. 제가 종추가 떨어지기 전에 비상 레버를 내렸습니다.",
+        "trustDelta": -8
+      }
+    ]
+  },
+  "myeongju": {
+    "name": "명주",
+    "role": "저택 기록관",
+    "hidden_subtext": "후원금이 밀려온 것이 소문이 되길 꺼린다.",
+    "gesture": "기록의 날짜를 읽을 때 편지 가장자리를 가린다.",
+    "surface_dialogue": {
+      "evening": [
+        "저택에 도착한 요청서는 모두 정리했습니다.",
+        "기록에 없는 이야기는 믿지 않아요."
+      ],
+      "morning": [
+        "온실에서 등기함이 잘 보이죠.",
+        "응접실 거울은 밝을 때 닦습니다."
+      ],
+      "progress": [
+        "기록을 모으고 계시군요. 제가 직접 본 일만 이야기할게요.",
+        "말보다 그날 남은 흔적을 먼저 살펴보세요."
+      ]
+    },
+    "confrontation": {
+      "clue": "letter-fragment",
+      "line": "그 조각은 제가 가려 둔 요청서의 일부예요. 지원금 독촉을 받았지만 안전 점검을 멈추라고 한 적은 없어요.",
+      "puzzle": "mirror"
+    },
+    "relations": [
+      "seojin",
+      "doyun"
+    ],
+    "id": "myeongju",
+    "age": 57,
+    "occupation": "저택 기록관",
+    "zoneId": "estate",
+    "personality": "책임 소재에 엄격하지만 공적인 체면을 중시한다.",
+    "speechStyle": "문장 앞에 날짜를 붙이고 들은 말과 본 말을 구분한다.",
+    "publicAlibi": "첫째 날 17시 58분 응접실에 있었다. 둘째 날에는 사본만 열람했다.",
+    "hiddenSubtext": "수리비 독촉장이 공개되면 점검을 강요한 사람으로 오해받을까 두렵다.",
+    "trustLevel": 61,
+    "suspicionThreshold": 44,
+    "relationships": [
+      {
+        "targetNpcId": "seojin",
+        "opinion": "일은 성실하나 조용히 빈틈을 메우려 한다.",
+        "rumor": "서진이 편지 솔기를 살피는 모습을 봤다."
+      }
+    ],
+    "smallTalk": [
+      "저택에 도착한 요청서는 모두 정리했습니다.",
+      "기록에 없는 이야기는 믿지 않아요."
+    ],
+    "interrogationTriggers": [
+      {
+        "id": "e1-letter",
+        "episodeId": "bell",
+        "clueId": "delivery",
+        "puzzleId": "m04",
+        "reaction": "배달 시간이 독촉장보다 뒤입니다. 제 편지는 점검 중지를 요구한 적이 없어요.",
+        "trustDelta": -8
+      }
+    ]
+  },
+  "seojin": {
+    "name": "서진",
+    "role": "저택 집사",
+    "hidden_subtext": "봉인이 멀쩡하다는 말로 자기가 편지를 열어 봤다는 사실을 감추려 한다.",
+    "gesture": "봉투를 꺼낼 때 봉인 면만 보여 준다.",
+    "surface_dialogue": {
+      "evening": [
+        "봉인에 손댄 사람은 없습니다.",
+        "배달함은 제가 정리했지요."
+      ],
+      "morning": [
+        "대기실 문은 아침 일찍 열어요.",
+        "온실 흙은 복도에 들이지 마세요."
+      ],
+      "progress": [
+        "기록을 모으고 계시군요. 제가 직접 본 일만 이야기할게요.",
+        "말보다 그날 남은 흔적을 먼저 살펴보세요."
+      ]
+    },
+    "confrontation": {
+      "clue": "letter-fragment",
+      "line": "봉인을 자르진 않았습니다. 옆 솔기로 편지를 빼 본 건 맞습니다.",
+      "puzzle": "letter"
+    },
+    "relations": [
+      "myeongju",
+      "eunseo"
+    ],
+    "id": "seojin",
+    "age": 36,
+    "occupation": "저택 집사",
+    "zoneId": "estate",
+    "personality": "품위를 중시하며 자기 방식으로 고용주를 보호한다.",
+    "speechStyle": "짧은 존댓말 끝에 꼭 사소한 관찰을 하나 덧붙인다.",
+    "publicAlibi": "첫째 날 내내 배달함을 정리했다. 둘째 날 18시 09분 보관실 앞을 지나갔다.",
+    "hiddenSubtext": "편지의 솔기를 열어 봤다. 둘째 날에는 서고 열쇠를 지수에게 빌려줬다.",
+    "trustLevel": 56,
+    "suspicionThreshold": 42,
+    "relationships": [
+      {
+        "targetNpcId": "jisu",
+        "opinion": "서류를 정리하는 사람에게는 열쇠가 필요하다고 믿었다.",
+        "rumor": "지수가 열쇠를 돌려줄 때 손에 탄소 가루가 묻었다."
+      }
+    ],
+    "smallTalk": [
+      "봉인에 손댄 사람은 없습니다.",
+      "배달함은 제가 정리했지요."
+    ],
+    "interrogationTriggers": [
+      {
+        "id": "e2-latch",
+        "episodeId": "ledger",
+        "clueId": "carbon",
+        "puzzleId": "m09",
+        "reaction": "사본의 자국은 대기실 복사대에서 났습니다. 지수에게 그날 열쇠를 빌려준 것도 맞습니다.",
+        "trustDelta": -8
+      }
+    ]
+  },
+  "yeongho": {
+    "name": "영호",
+    "role": "항구 창고지기",
+    "hidden_subtext": "연체된 재고 점검을 핑계로 출항과 직접 관련 없는 창고 출입까지 부인한다.",
+    "gesture": "장화에 묻은 흙을 벽에 긁어낸다.",
+    "surface_dialogue": {
+      "evening": [
+        "문에 간 사람은 못 봤소.",
+        "출입부는 거짓말을 못 합니다."
+      ],
+      "morning": [
+        "첫 배가 들어올 때 창고부터 엽니다.",
+        "창고 흙은 항구 모래보다 검죠."
+      ],
+      "progress": [
+        "기록을 모으고 계시군요. 제가 직접 본 일만 이야기할게요.",
+        "말보다 그날 남은 흔적을 먼저 살펴보세요."
+      ]
+    },
+    "confrontation": {
+      "clue": "tracks",
+      "line": "문까지 갔다가 장화를 털며 뒷걸음질했소. 종이 멎기 전부터 나는 항구에 있었소.",
+      "puzzle": "footprint"
+    },
+    "relations": [
+      "nari"
+    ],
+    "id": "yeongho",
+    "age": 52,
+    "occupation": "창고지기",
+    "zoneId": "harbor",
+    "personality": "일을 미루지만 다른 사람의 안전은 챙긴다.",
+    "speechStyle": "몸을 움직이며 말하고 문장 끝을 짧게 끊는다.",
+    "publicAlibi": "두 날 모두 17시 50분 이후 부두 근무를 했다.",
+    "hiddenSubtext": "연체된 창고 검수를 숨기려고 진흙 발자국을 부정했다.",
+    "trustLevel": 59,
+    "suspicionThreshold": 40,
+    "relationships": [
+      {
+        "targetNpcId": "nari",
+        "opinion": "기록을 바로잡을 용기는 있다고 여긴다.",
+        "rumor": "나리가 출항 기록에 승선 마감을 옮겨 썼다."
+      }
+    ],
+    "smallTalk": [
+      "문에 간 사람은 못 봤소.",
+      "출입부는 거짓말을 못 합니다."
+    ],
+    "interrogationTriggers": []
+  },
+  "nari": {
+    "name": "나리",
+    "role": "여객선 표지기",
+    "hidden_subtext": "승선과 출항을 같은 시각으로 적었던 기록 실수를 숨기고 싶다.",
+    "gesture": "원본 명단을 펼칠 때 자꾸 시계부터 확인한다.",
+    "surface_dialogue": {
+      "evening": [
+        "출항표를 확인하면 됩니다.",
+        "승선은 저녁 종 전에 마쳤어요."
+      ],
+      "morning": [
+        "오늘 첫 배는 안개가 옅을 때 들어왔어요.",
+        "손님이 타고 내릴 때마다 한 줄씩 적어요."
+      ],
+      "progress": [
+        "기록을 모으고 계시군요. 제가 직접 본 일만 이야기할게요.",
+        "말보다 그날 남은 흔적을 먼저 살펴보세요."
+      ]
+    },
+    "confrontation": {
+      "clue": "harbor-log",
+      "line": "이 장부의 시각은 승선 마감입니다. 배에 올랐다고 그 시각에 떠난 건 아니에요.",
+      "puzzle": "ferry"
+    },
+    "relations": [
+      "yeongho"
+    ],
+    "id": "nari",
+    "age": 28,
+    "occupation": "선착장 표지기",
+    "zoneId": "harbor",
+    "personality": "원칙적이지만 서두르면 표제를 놓친다.",
+    "speechStyle": "숫자를 말하기 전에 기록의 제목부터 읽는다.",
+    "publicAlibi": "첫째 날 선박은 18시 이후 떠났다. 둘째 날 18시 10분에는 배표를 검사했다.",
+    "hiddenSubtext": "출항 시각을 승선 마감과 혼동할 뻔한 초안을 숨겨 두었다.",
+    "trustLevel": 65,
+    "suspicionThreshold": 48,
+    "relationships": [
+      {
+        "targetNpcId": "yeongho",
+        "opinion": "영호가 늦어도 배에서 물건을 잃어버리지는 않는다.",
+        "rumor": "발자국은 창고 쪽이 아닌 길 쪽으로 늘었다."
+      }
+    ],
+    "smallTalk": [
+      "출항표를 확인하면 됩니다.",
+      "승선은 저녁 종 전에 마쳤어요."
+    ],
+    "interrogationTriggers": [
+      {
+        "id": "e1-dock",
+        "episodeId": "bell",
+        "clueId": "letter-fragment",
+        "puzzleId": "m05",
+        "reaction": "편지에 적힌 배의 시각은 승선 마감이었어요. 출항표와 대조해 보세요.",
+        "trustDelta": -8
+      }
+    ]
+  },
+  "hajin": {
+    "name": "하진",
+    "role": "찻집 주인",
+    "hidden_subtext": "배달이 늦었다고 오해받을까 봐 자신이 직접 시계탑까지 갔음을 말하지 않았다.",
+    "gesture": "빈 받침을 무의식적으로 배달 쟁반에 되놓는다.",
+    "surface_dialogue": {
+      "evening": [
+        "손님은 늘 제시간에 왔어요.",
+        "잔은 식어도 영수증의 시간은 바뀌지 않죠."
+      ],
+      "morning": [
+        "첫 물은 흙냄새가 나면 버려요.",
+        "잔을 예열해 두면 덜 식지요."
+      ],
+      "progress": [
+        "기록을 모으고 계시군요. 제가 직접 본 일만 이야기할게요.",
+        "말보다 그날 남은 흔적을 먼저 살펴보세요."
+      ]
+    },
+    "confrontation": {
+      "clue": "cup-object",
+      "line": "그건 손님 잔이 아니라 제 배달용 받침입니다. 17시 55분에 도윤에게 공방에서 직접 차를 건넸어요.",
+      "puzzle": null,
+      "reward": "delivery"
+    },
+    "relations": [
+      "doyun",
+      "yura"
+    ],
+    "id": "hajin",
+    "age": 33,
+    "occupation": "찻집 주인",
+    "zoneId": "oldtown",
+    "personality": "작은 습관과 시간을 잘 기억하고 남의 사정에 관대하다.",
+    "speechStyle": "냄새와 온도를 빗대어 설명하고 날짜를 되묻는다.",
+    "publicAlibi": "첫째 날 17시 55분 공방에서 도윤에게 차를 직접 건넸다.",
+    "hiddenSubtext": "배달이 늦었다는 항의를 피하려 그날 영수증을 영업 장부와 따로 보관했다.",
+    "trustLevel": 71,
+    "suspicionThreshold": 42,
+    "relationships": [
+      {
+        "targetNpcId": "doyun",
+        "opinion": "도윤이 안전을 소홀히 했다고 단정하고 싶지 않다.",
+        "rumor": "그날 공방의 벽시계가 17시 55분이었다."
+      }
+    ],
+    "smallTalk": [
+      "손님은 늘 제시간에 왔어요.",
+      "잔은 식어도 영수증의 시간은 바뀌지 않죠."
+    ],
+    "interrogationTriggers": [
+      {
+        "id": "e1-receipt",
+        "episodeId": "bell",
+        "clueId": "fracture",
+        "puzzleId": "m03",
+        "reaction": "그 갈라진 핀을 볼 때 차를 내려놓았어요. 영수증을 시간순으로 맞춰 보세요.",
+        "trustDelta": -8
+      }
+    ]
+  },
+  "yura": {
+    "name": "유라",
+    "role": "고서점 주인",
+    "hidden_subtext": "고서점 지하실에서 수리 기금 장부를 관리하지만 후원자의 신원을 드러내고 싶지 않다.",
+    "gesture": "서랍을 닫을 때 아래 칸만 손바닥으로 덮는다.",
+    "surface_dialogue": {
+      "evening": [
+        "지하실 문은 오래전부터 잠겨 있어요.",
+        "장부에는 추측 대신 날짜를 적습니다."
+      ],
+      "morning": [
+        "고서는 낮에 펼쳐야 종이 결이 보여요.",
+        "낱장만 떨어진 장부를 찾습니다."
+      ],
+      "progress": [
+        "기록을 모으고 계시군요. 제가 직접 본 일만 이야기할게요.",
+        "말보다 그날 남은 흔적을 먼저 살펴보세요."
+      ]
+    },
+    "confrontation": {
+      "clue": "delivery",
+      "line": "배달 기록은 따로 보관했습니다. 수리비는 맡아 뒀지만 도윤에게 점검을 미루라고 한 적은 없어요.",
+      "puzzle": "shelf"
+    },
+    "relations": [
+      "hajin",
+      "myeongju"
+    ],
+    "id": "yura",
+    "age": 39,
+    "occupation": "고서점 주인",
+    "zoneId": "oldtown",
+    "personality": "장부를 아끼고, 의심을 받으면 근거부터 따진다.",
+    "speechStyle": "사실을 열거하고 마지막에 조용히 질문을 돌려준다.",
+    "publicAlibi": "둘째 날 18시 08분 보관실에서 원본 장부를 보고 18시 12분에 다시 왔다.",
+    "hiddenSubtext": "후원자 익명 약속 때문에 사본을 따로 만들었고, 원본이 사라져 사본 제작까지 의심받는다.",
+    "trustLevel": 58,
+    "suspicionThreshold": 39,
+    "relationships": [
+      {
+        "targetNpcId": "jisu",
+        "opinion": "지수가 무능한 사람은 아니라고 여긴다.",
+        "rumor": "지수는 원본에만 있는 정정 표시를 알고 있었다."
+      }
+    ],
+    "smallTalk": [
+      "지하실 문은 오래전부터 잠겨 있어요.",
+      "장부에는 추측 대신 날짜를 적습니다."
+    ],
+    "interrogationTriggers": [
+      {
+        "id": "e2-copy",
+        "episodeId": "ledger",
+        "clueId": "stock-ledger",
+        "puzzleId": "m08",
+        "reaction": "그 표는 원본에만 있던 표시입니다. 사본은 제가 만들었지만 가져간 것은 아닙니다.",
+        "trustDelta": -8
+      }
+    ]
+  },
+  "jisu": {
+    "id": "jisu",
+    "name": "지수",
+    "age": 31,
+    "occupation": "수리 기금 회계원",
+    "zoneId": "attic",
+    "personality": "완벽주의자. 사소한 실수가 공개되면 모든 신뢰를 잃는다고 생각한다.",
+    "speechStyle": "불리할 때는 능동문을 피하고 정정을 먼저 제안한다.",
+    "publicAlibi": "둘째 날 18시 05분부터 18시 20분까지 온실에 있었고 서고에는 간 적이 없다.",
+    "hiddenSubtext": "18시 10분 원본 장부를 봉투에 옮겨 사물함에 숨겼다. 비상 수리비를 중복 기입한 행을 가리고 싶었다.",
+    "trustLevel": 48,
+    "suspicionThreshold": 44,
+    "relationships": [
+      {
+        "targetNpcId": "yura",
+        "opinion": "유라가 고의와 실수를 구분해 주길 바란다.",
+        "rumor": "유라가 만든 사본에는 마지막 정정란이 빠졌다."
+      }
+    ],
+    "smallTalk": [
+      "장부에는 정정란이 따로 있습니다.",
+      "수리 기금의 항목을 다시 확인하고 있습니다."
+    ],
+    "interrogationTriggers": [
+      {
+        "id": "e2-time",
+        "episodeId": "ledger",
+        "clueId": "latch",
+        "witnessId": "minho",
+        "puzzleId": "m10",
+        "reaction": "온실에 계속 있었다는 말은 취소하겠습니다. 18시 10분 전후의 기록을 확인해 주세요.",
+        "trustDelta": -8
+      },
+      {
+        "id": "e2-signature",
+        "episodeId": "ledger",
+        "clueId": "locker",
+        "puzzleId": "m12",
+        "reaction": "사물함을 열어 보세요. 그 봉투는 제가 맡겼습니다. 정정란을 보여 주기가 두려웠습니다.",
+        "trustDelta": -8
+      }
+    ]
+  },
+  "minho": {
+    "id": "minho",
+    "name": "민호",
+    "age": 44,
+    "occupation": "온실 야간 관리인",
+    "zoneId": "estate",
+    "personality": "규칙에 엄격하지만 다른 사람의 이유에는 귀를 기울인다.",
+    "speechStyle": "확인한 사실은 “내 눈으로 봤습니다”로 끝낸다.",
+    "publicAlibi": "둘째 날 18시 09분 온실을 잠그고 18시 20분까지 열지 않았다. 지수도 보지 못했다.",
+    "hiddenSubtext": "아픈 손목 때문에 잠금 절차를 늦춘 적이 있어 이번 기록만은 정확히 남겼다.",
+    "trustLevel": 67,
+    "suspicionThreshold": 43,
+    "relationships": [
+      {
+        "targetNpcId": "jisu",
+        "opinion": "온실에 있었다는 말은 잠금 기록과 맞지 않는다.",
+        "rumor": "18시 09분부터 닫힌 문의 봉인이 그대로였다."
+      }
+    ],
+    "smallTalk": [
+      "온실은 닫는 시각을 늘 적습니다.",
+      "잎에 남은 물기는 시각을 말해 주진 않아요."
+    ],
+    "interrogationTriggers": [
+      {
+        "id": "e2-locker",
+        "episodeId": "ledger",
+        "clueId": "schedule",
+        "puzzleId": "m11",
+        "reaction": "온실은 잠겨 있었습니다. 보관실 복도에서 봉투를 든 사람이 사물함으로 가는 것은 봤어요.",
+        "trustDelta": -8
+      }
+    ]
+  }
+}
