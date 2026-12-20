@@ -88,7 +88,7 @@ Node.js 22.12 이상에서 `npm.cmd install`을 한 번 실행하고 `npm.cmd st
 - React 및 React DOM. MIT. 화면과 UI 상태에 사용. [React 라이선스](https://github.com/facebook/react/blob/main/LICENSE)
 - Vite. MIT. 개발 서버와 빌드에 사용. [Vite 라이선스](https://github.com/vitejs/vite/blob/main/LICENSE)
 - 타이틀과 서막의 음악·효과음은 브라우저의 Web Audio로 연주합니다. 서막의 대사와 재생 시간은 `src/prologue/director.js`, 음악은 `src/prologue/score.js`에서 조정합니다. 자동 재생이 차단되면 타이틀 배경을 클릭하세요.
-- 개발 중 검토한 [The Silent Belfry - Opening Theme](https://suno.com/song/83690c5b-db41-4670-b6b7-54e3eef6eebd)는 Suno 무료 플랜 비상업용 음원입니다. 현재 게임에서 쓰지 않아 제출본에서 제외했습니다.
+- 개발 중 만든 [The Silent Belfry - Opening Theme](https://suno.com/song/83690c5b-db41-4670-b6b7-54e3eef6eebd)는 Suno 무료 플랜의 비상업용 음원입니다. 원본은 `public/assets/audio/bgm_intro.mp3`에 포함했습니다. 현재 타이틀과 서막에서는 Web Audio로 연주한 음악이 재생됩니다.
 - 마을 진입 시 탐험곡으로 전환합니다. 탐험·퍼즐·추궁 음악과 효과음은 Web Audio API로 합성합니다. [MDN Web Audio 사용 지침](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Best_practices)
 - 마을 배경과 인물 그림은 OpenAI의 내장 이미지 생성 도구로 이 프로젝트를 위해 만들었습니다. 게임은 `public/assets/village/`의 PNG를 로컬에서 읽습니다. 지도 좌표와 이동할 수 있는 길은 `src/data/connectedVillage.json`에서 관리합니다.
 
